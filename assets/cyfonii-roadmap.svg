@@ -1,61 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 274" width="1200" height="274" role="img" aria-labelledby="c-road-title c-road-desc">
-  <title id="c-road-title">Engineering Journey, Leadership &amp; Certifications</title>
-  <desc id="c-road-desc">Cyfonii horizontal cosmic roadmap highlighting Infosys Springboard, SmaranAI.in, MITS Gwalior leadership, and certifications.</desc>
-  <defs>
-    <linearGradient id="roadLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#5C27FE"/>
-      <stop offset="50%" stop-color="#58A6FF"/>
-      <stop offset="100%" stop-color="#F0883E"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 434" width="900" height="434" role="img" aria-labelledby="r-title r-desc">
+  <title id="r-title">Experience, Leadership &amp; Certifications</title>
+  <desc id="r-desc">Cyfonii high-contrast roadmap of Infosys Springboard, SmaranAI.in, MITS Gwalior leadership, and certifications.</desc>
 
-  <rect x="1" y="1" width="1198" height="272" rx="18" fill="#070A29" stroke="#2B3068" stroke-width="1.5"/>
-  <text x="39" y="38" fill="#DEC7FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">EXPERIENCE · LEADERSHIP · CREDENTIALS</text>
-  <text x="39" y="60" fill="#FFFFFF" font-family="'Orbitron', 'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="20" font-weight="700">Engineering Roadmap</text>
+  <rect x="1" y="1" width="898" height="432" rx="22" fill="#090B1A" stroke="#353D7A" stroke-width="1.6"/>
+  <text x="32" y="38" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">EXPERIENCE · LEADERSHIP · CREDENTIALS</text>
+  <text x="32" y="68" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800">Engineering Journey</text>
 
-  <line x1="120" y1="76" x2="1080" y2="76" stroke="url(#roadLine)" stroke-width="2.2" opacity="0.75"/>
-  <circle cx="171" cy="76" r="7" fill="#DEC7FF" stroke="#070A29" stroke-width="3"/>
-  <g transform="translate(39, 98)">
-    <rect x="0" y="0" width="264" height="152" rx="14" fill="#10143A" stroke="#2B3068" stroke-width="1.2"/>
-    <rect x="0" y="0" width="264" height="3.5" rx="1.75" fill="#DEC7FF"/>
-    <text x="16" y="26" fill="#DEC7FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.7">ONGOING</text>
-    <text x="16" y="52" fill="#FFFFFF" font-family="'Orbitron', 'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="15.5" font-weight="700">Infosys Springboard</text>
-    <text x="16" y="73" fill="#DEC7FF" font-family="'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">AI Intern · SupportPilot</text>
-    <foreignObject x="16" y="84" width="232" height="58">
-      <div xmlns="http://www.w3.org/1999/xhtml" style="color:#B6BBD9;font-family:'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-size:11.8px;line-height:1.45;">FastAPI, ML triage, ChromaDB + Ollama RAG, Jira &amp; email ops.</div>
-    </foreignObject>
+  <g transform="translate(32, 92)">
+    <rect x="0" y="0" width="408" height="148" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
+    <rect x="0" y="0" width="408" height="4" rx="2" fill="#D8B4FE"/>
+    <text x="18" y="28" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">ONGOING · AI, ML &amp; AGENTIC AI</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="800">Infosys Springboard</text>
+    <text x="18" y="78" fill="#D8B4FE" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">AI Intern — SupportPilot</text>
+    <circle cx="22" cy="100" r="3" fill="#D8B4FE"/>
+    <text x="34" y="104" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Building AI customer support platform in Python &amp; FastAPI</text>
+    <circle cx="22" cy="122" r="3" fill="#D8B4FE"/>
+    <text x="34" y="126" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Multi-agent RAG (ChromaDB + Ollama), Jira &amp; email ops</text>
   </g>
-  <circle cx="457" cy="76" r="7" fill="#58A6FF" stroke="#070A29" stroke-width="3"/>
-  <g transform="translate(325, 98)">
-    <rect x="0" y="0" width="264" height="152" rx="14" fill="#10143A" stroke="#2B3068" stroke-width="1.2"/>
-    <rect x="0" y="0" width="264" height="3.5" rx="1.75" fill="#58A6FF"/>
-    <text x="16" y="26" fill="#58A6FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.7">NOV 2025 – JAN 2026</text>
-    <text x="16" y="52" fill="#FFFFFF" font-family="'Orbitron', 'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="15.5" font-weight="700">SmaranAI.in</text>
-    <text x="16" y="73" fill="#DEC7FF" font-family="'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Junior Agentic AI Developer</text>
-    <foreignObject x="16" y="84" width="232" height="58">
-      <div xmlns="http://www.w3.org/1999/xhtml" style="color:#B6BBD9;font-family:'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-size:11.8px;line-height:1.45;">Applied Agentic AI workflows &amp; LLM integration pipelines.</div>
-    </foreignObject>
+  <g transform="translate(460, 92)">
+    <rect x="0" y="0" width="408" height="148" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
+    <rect x="0" y="0" width="408" height="4" rx="2" fill="#38BDF8"/>
+    <text x="18" y="28" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">NOV 2025 – JAN 2026</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="800">SmaranAI.in</text>
+    <text x="18" y="78" fill="#D8B4FE" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Junior Agentic AI Developer</text>
+    <circle cx="22" cy="100" r="3" fill="#38BDF8"/>
+    <text x="34" y="104" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Developed applied Agentic AI workflows &amp; LLM pipelines</text>
+    <circle cx="22" cy="122" r="3" fill="#38BDF8"/>
+    <text x="34" y="126" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Collaborated on context-aware reasoning systems</text>
   </g>
-  <circle cx="743" cy="76" r="7" fill="#3FB950" stroke="#070A29" stroke-width="3"/>
-  <g transform="translate(611, 98)">
-    <rect x="0" y="0" width="264" height="152" rx="14" fill="#10143A" stroke="#2B3068" stroke-width="1.2"/>
-    <rect x="0" y="0" width="264" height="3.5" rx="1.75" fill="#3FB950"/>
-    <text x="16" y="26" fill="#3FB950" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.7">2024 – PRESENT</text>
-    <text x="16" y="52" fill="#FFFFFF" font-family="'Orbitron', 'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="15.5" font-weight="700">MITS Gwalior</text>
-    <text x="16" y="73" fill="#DEC7FF" font-family="'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Startup Cell &amp; Soft Civil Club</text>
-    <foreignObject x="16" y="84" width="232" height="58">
-      <div xmlns="http://www.w3.org/1999/xhtml" style="color:#B6BBD9;font-family:'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-size:11.8px;line-height:1.45;">Executive &amp; Technical Lead driving workshops &amp; outreach.</div>
-    </foreignObject>
+  <g transform="translate(32, 260)">
+    <rect x="0" y="0" width="408" height="148" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
+    <rect x="0" y="0" width="408" height="4" rx="2" fill="#34D399"/>
+    <text x="18" y="28" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">2023 – PRESENT · MITS GWALIOR</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="800">Education &amp; Campus Leadership</text>
+    <text x="18" y="78" fill="#D8B4FE" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">B.Tech Mathematics &amp; Computing</text>
+    <circle cx="22" cy="100" r="3" fill="#34D399"/>
+    <text x="34" y="104" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Startup Cell, MITS — Executive (2024 – Present)</text>
+    <circle cx="22" cy="122" r="3" fill="#34D399"/>
+    <text x="34" y="126" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Soft Civil Club, MITS — Technical Lead (2024 – Present)</text>
   </g>
-  <circle cx="1029" cy="76" r="7" fill="#F0883E" stroke="#070A29" stroke-width="3"/>
-  <g transform="translate(897, 98)">
-    <rect x="0" y="0" width="264" height="152" rx="14" fill="#10143A" stroke="#2B3068" stroke-width="1.2"/>
-    <rect x="0" y="0" width="264" height="3.5" rx="1.75" fill="#F0883E"/>
-    <text x="16" y="26" fill="#F0883E" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.7">4 CERTIFICATIONS</text>
-    <text x="16" y="52" fill="#FFFFFF" font-family="'Orbitron', 'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="15.5" font-weight="700">AI &amp; GPU Systems</text>
-    <text x="16" y="73" fill="#DEC7FF" font-family="'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Verified Credentials</text>
-    <foreignObject x="16" y="84" width="232" height="58">
-      <div xmlns="http://www.w3.org/1999/xhtml" style="color:#B6BBD9;font-family:'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-size:11.8px;line-height:1.45;">GenAI Intensive · Accelerated AI · Intro to LLMs · GPU Arch.</div>
-    </foreignObject>
+  <g transform="translate(460, 260)">
+    <rect x="0" y="0" width="408" height="148" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
+    <rect x="0" y="0" width="408" height="4" rx="2" fill="#FB923C"/>
+    <text x="18" y="28" fill="#FB923C" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">VERIFIED CREDENTIALS</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="800">Technical Certifications</text>
+    <text x="18" y="78" fill="#D8B4FE" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">AI, LLMs &amp; GPU Computing</text>
+    <circle cx="22" cy="100" r="3" fill="#FB923C"/>
+    <text x="34" y="104" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">5-Day Generative AI Intensive · Applied Accelerated AI</text>
+    <circle cx="22" cy="122" r="3" fill="#FB923C"/>
+    <text x="34" y="126" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Intro to Large Language Models · GPU Architectures</text>
   </g>
 </svg>

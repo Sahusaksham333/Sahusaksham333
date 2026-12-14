@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 492" width="900" height="492" role="img" aria-labelledby="l-title l-desc">
+  <title id="l-title">Languages &amp; Engineering Stack</title>
+  <desc id="l-desc">Visual grid of Saksham Sahu's programming languages with custom language symbols and AI/Backend/DevOps stack.</desc>
+
+  <rect x="1" y="1" width="898" height="490" rx="22" fill="#090B1A" stroke="#353D7A" stroke-width="1.6"/>
+  <text x="32" y="38" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">PROGRAMMING LANGUAGES &amp; CORE STACK</text>
+  <text x="32" y="68" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800">Most Used Languages &amp; Frameworks</text>
+
+  <g transform="translate(32, 92)">
+    <rect x="0" y="0" width="264" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
+    <g transform="translate(18, 18)">
+      <rect x="0" y="0" width="46" height="46" rx="12" fill="#3776AB" fill-opacity="0.22" stroke="#FFD43B" stroke-width="1.4"/>
+      <path d="M 23 10 C 16 10 16 13.5 16 16 L 23 16 L 23 18 L 13.5 18 C 11 18 10 20 10 23 C 10 26 11 28 13.5 28 L 16 28 L 16 25 C 16 22.5 18 20.5 20.5 20.5 L 27 20.5 C 29 20.5 30 19 30 17 L 30 13.5 C 30 11 28 10 23 10 Z" fill="#38BDF8"/>
+      <path d="M 23 36 C 30 36 30 32.5 30 30 L 23 30 L 23 28 L 32.5 28 C 35 28 36 26 36 23 C 36 20 35 18 32.5 18 L 30 18 L 30 21 C 30 23.5 28 25.5 25.5 25.5 L 19 25.5 C 17 25.5 16 27 16 29 L 16 32.5 C 16 35 18 36 23 36 Z" fill="#FACC15"/>
+      <circle cx="19.5" cy="13.5" r="1.4" fill="#090B1A"/>
+      <circle cx="26.5" cy="32.5" r="1.4" fill="#090B1A"/>
+    </g>
+    <text x="78" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Python</text>
+    <text x="78" y="59" fill="#B8C2E0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">AI, ML, FastAPI &amp; RAG</text>
+    <rect x="18" y="88" width="228" height="10" rx="5" fill="#0B0F29"/>
+    <rect x="18" y="88" width="216" height="10" rx="5" fill="#FFD43B"/>
+    <text x="246" y="115" text-anchor="end" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Core Stack</text>
+    <circle cx="24" cy="111" r="4" fill="#FFD43B"/>
+    <text x="34" y="115" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Active Production</text>
+  </g>
+  <g transform="translate(318, 92)">
+    <rect x="0" y="0" width="264" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
+    <g transform="translate(18, 18)">
+      <rect x="0" y="0" width="46" height="46" rx="12" fill="#00599C" fill-opacity="0.25" stroke="#659AD2" stroke-width="1.4"/>
+      <polygon points="23,7 37,15 37,31 23,39 9,31 9,15" fill="#1D4ED8" stroke="#659AD2" stroke-width="1.3"/>
+      <text x="23" y="27.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="800">C++</text>
+    </g>
+    <text x="78" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">C++</text>
+    <text x="78" y="59" fill="#B8C2E0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">DSA, Algorithms &amp; Compilers</text>
+    <rect x="18" y="88" width="228" height="10" rx="5" fill="#0B0F29"/>
+    <rect x="18" y="88" width="196" height="10" rx="5" fill="#659AD2"/>
+    <text x="246" y="115" text-anchor="end" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Core Stack</text>
+    <circle cx="24" cy="111" r="4" fill="#659AD2"/>
+    <text x="34" y="115" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Active Production</text>
+  </g>
+  <g transform="translate(604, 92)">
+    <rect x="0" y="0" width="264" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
+    <g transform="translate(18, 18)">
+      <rect x="0" y="0" width="46" height="46" rx="12" fill="#F7DF1E" stroke="#FEF08A" stroke-width="1.4"/>
+      <text x="25" y="34" text-anchor="middle" fill="#090B1A" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">JS</text>
+    </g>
+    <text x="78" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">JavaScript</text>
+    <text x="78" y="59" fill="#B8C2E0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Full-Stack &amp; Web UI</text>
+    <rect x="18" y="88" width="228" height="10" rx="5" fill="#0B0F29"/>
+    <rect x="18" y="88" width="186" height="10" rx="5" fill="#FDE047"/>
+    <text x="246" y="115" text-anchor="end" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Core Stack</text>
+    <circle cx="24" cy="111" r="4" fill="#FDE047"/>
+    <text x="34" y="115" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Active Production</text>
+  </g>
+  <g transform="translate(32, 240)">
+    <rect x="0" y="0" width="264" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
+    <g transform="translate(18, 18)">
+      <rect x="0" y="0" width="46" height="46" rx="12" fill="#336791" fill-opacity="0.25" stroke="#60A5FA" stroke-width="1.4"/>
+      <ellipse cx="23" cy="14" rx="11" ry="4.2" fill="none" stroke="#60A5FA" stroke-width="2"/>
+      <path d="M 12 14 L 12 31 C 12 33.4 17 35.2 23 35.2 C 29 35.2 34 33.4 34 31 L 34 14" fill="none" stroke="#60A5FA" stroke-width="2"/>
+      <path d="M 12 22.5 C 12 24.9 17 26.7 23 26.7 C 29 26.7 34 24.9 34 22.5" fill="none" stroke="#60A5FA" stroke-width="1.6"/>
+    </g>
+    <text x="78" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">SQL</text>
+    <text x="78" y="59" fill="#B8C2E0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Neon PostgreSQL &amp; FTS5</text>
+    <rect x="18" y="88" width="228" height="10" rx="5" fill="#0B0F29"/>
+    <rect x="18" y="88" width="191" height="10" rx="5" fill="#60A5FA"/>
+    <text x="246" y="115" text-anchor="end" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Core Stack</text>
+    <circle cx="24" cy="111" r="4" fill="#60A5FA"/>
+    <text x="34" y="115" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Active Production</text>
+  </g>
+  <g transform="translate(318, 240)">
+    <rect x="0" y="0" width="264" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
+    <g transform="translate(18, 18)">
+      <rect x="0" y="0" width="46" height="46" rx="12" fill="#5C6BC0" fill-opacity="0.25" stroke="#A5B4FC" stroke-width="1.4"/>
+      <polygon points="23,7 37,15 37,31 23,39 9,31 9,15" fill="#3730A3" stroke="#A5B4FC" stroke-width="1.3"/>
+      <text x="23" y="29" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="800">C</text>
+    </g>
+    <text x="78" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">C</text>
+    <text x="78" y="59" fill="#B8C2E0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Core CS &amp; Systems</text>
+    <rect x="18" y="88" width="228" height="10" rx="5" fill="#0B0F29"/>
+    <rect x="18" y="88" width="177" height="10" rx="5" fill="#A5B4FC"/>
+    <text x="246" y="115" text-anchor="end" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Core Stack</text>
+    <circle cx="24" cy="111" r="4" fill="#A5B4FC"/>
+    <text x="34" y="115" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Active Production</text>
+  </g>
+  <g transform="translate(604, 240)">
+    <rect x="0" y="0" width="264" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
+    <g transform="translate(18, 18)">
+      <rect x="0" y="0" width="46" height="46" rx="12" fill="#276DC3" fill-opacity="0.25" stroke="#93C5FD" stroke-width="1.4"/>
+      <ellipse cx="21" cy="24" rx="13" ry="9" fill="none" stroke="#93C5FD" stroke-width="2"/>
+      <text x="25" y="30" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="800">R</text>
+    </g>
+    <text x="78" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">R</text>
+    <text x="78" y="59" fill="#B8C2E0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Statistical Computing</text>
+    <rect x="18" y="88" width="228" height="10" rx="5" fill="#0B0F29"/>
+    <rect x="18" y="88" width="164" height="10" rx="5" fill="#93C5FD"/>
+    <text x="246" y="115" text-anchor="end" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Core Stack</text>
+    <circle cx="24" cy="111" r="4" fill="#93C5FD"/>
+    <text x="34" y="115" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Active Production</text>
+  </g>
+
+  <text x="32" y="384" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1">AI, BACKEND &amp; DEVOPS ECOSYSTEM</text>
+  <rect x="32" y="398" width="92" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="45" cy="412" r="3.5" fill="#38BDF8"/>
+  <text x="56" y="416.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">FastAPI</text>
+  <rect x="134" y="398" width="93" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="147" cy="412" r="3.5" fill="#D8B4FE"/>
+  <text x="158" y="416.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">ChromaDB</text>
+  <rect x="237" y="398" width="92" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="250" cy="412" r="3.5" fill="#34D399"/>
+  <text x="261" y="416.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Ollama</text>
+  <rect x="339" y="398" width="127" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="352" cy="412" r="3.5" fill="#FB923C"/>
+  <text x="363" y="416.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Hugging Face</text>
+  <rect x="475" y="398" width="127" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="488" cy="412" r="3.5" fill="#38BDF8"/>
+  <text x="499" y="416.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Scikit-learn</text>
+  <rect x="611" y="398" width="144" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="624" cy="412" r="3.5" fill="#D8B4FE"/>
+  <text x="635" y="416.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Pandas &amp; NumPy</text>
+  <rect x="764" y="398" width="92" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="777" cy="412" r="3.5" fill="#38BDF8"/>
+  <text x="788" y="416.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Docker</text>
+  <rect x="32" y="436" width="110" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="45" cy="450" r="3.5" fill="#D8B4FE"/>
+  <text x="56" y="454.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Kubernetes</text>
+  <rect x="152" y="436" width="144" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="165" cy="450" r="3.5" fill="#34D399"/>
+  <text x="176" y="454.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">GitHub Actions</text>
+  <rect x="305" y="436" width="152" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="318" cy="450" r="3.5" fill="#38BDF8"/>
+  <text x="329" y="454.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Neon PostgreSQL</text>
+  <rect x="467" y="436" width="118" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="480" cy="450" r="3.5" fill="#FB923C"/>
+  <text x="491" y="454.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">SQLite FTS5</text>
+  <rect x="595" y="436" width="135" height="28" rx="8" fill="#1B214D" stroke="#353D7A" stroke-width="1.1"/>
+  <circle cx="608" cy="450" r="3.5" fill="#D8B4FE"/>
+  <text x="619" y="454.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Jira &amp; Render</text>
+</svg>
