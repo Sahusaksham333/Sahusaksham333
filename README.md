@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=780&lines=Hello%2C+I%E2%80%99m+Saksham+Sahu;Software%2C+AI%2FML+%26+Full-Stack+Developer;Building+Agentic+AI+%26+RAG+Systems;B.Tech+Mathematics+%26+Computing+%40+MITS+Gwalior" />
+<img src="./assets/hero-banner.svg" alt="Saksham Sahu — Software, AI/ML & Full-Stack Developer" width="100%"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://sahusaksham333.github.io/_/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-sakshamsahu-1f6feb?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-sahusaksham333.github.io-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://riseahead333.in">
-  <img src="https://img.shields.io/badge/🚀_RiseAhead-riseahead333.in-6f42c1?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RiseAhead-riseahead333.in-8957e5?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/sakshamsahu333">
   <img src="https://img.shields.io/badge/LinkedIn-Saksham_Sahu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://www.kaggle.com/sakshamsahu333">
-  <img src="https://img.shields.io/badge/Kaggle-AI_Experiments-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kaggle-Experiments-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
 </a>
 <a href="mailto:sahusaksham333@gmail.com">
   <img src="https://img.shields.io/badge/Email-Collaborate-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -24,78 +24,40 @@
 
 <br/>
 
-<table align="center" width="100%" border="0">
-<tr>
-<td width="60%" valign="top">
-
-## 🧠 About Me
-
-I am a **B.Tech Mathematics & Computing undergraduate** at **MITS Gwalior** with hands-on experience building **Agentic AI workflows**, **RAG pipelines**, **multilingual NLP systems**, and **production web infrastructure**.
-
-I focus on **engineering intelligence as a reliable system**, where software and AI agents operate under:
-- ✅ Clear objectives & observable state
-- 🛡️ Structured validation & constraints
-- 🔄 Production-ready backend architecture
-
-> ❝ *An agent is only intelligent if it can decide under uncertainty and act responsibly.* ❞
-
-🎯 **Open to:** Software Engineering, AI/ML, and Applied Research roles.
-
-</td>
-<td width="40%" valign="top">
-
-## 🚀 What I Work On
-
-- 🧩 **Multi-agent orchestration & control flows**
-- 📚 **RAG pipelines (ChromaDB, Ollama, LLMs)**
-- 🌍 **Multilingual NLP & intent systems**
-- ⚙️ **Production backends (FastAPI, PostgreSQL)**
-- 🐳 **DevOps, CI/CD & cloud deployments**
-
-</td>
-</tr>
-</table>
-
----
-
 <div align="center">
 
-### 🧑‍💻 Experience
-
-#### **AI Intern — Infosys Springboard** *(AI, ML & Agentic AI | Ongoing)*
-<em>Project: <strong>SupportPilot</strong> — AI-Powered Customer Support & Ticket Resolution Agent</em>
+<img src="./assets/agent-architecture.svg" alt="SupportPilot Multi-Agent RAG Architecture" width="100%"/>
 
 </div>
 
 <br/>
 
-| Focus Area | Engineering Impact |
-| :--- | :--- |
-| **Platform & ML** | Developing an AI-powered customer support platform using **Python** and **FastAPI** with ML-based ticket classification, priority prediction, and automated categorization |
-| **Multi-Agent RAG** | Integrating **RAG, ChromaDB, and Ollama** for knowledge-based troubleshooting across a multi-agent workflow (diagnosis, retrieval, resolution validation, and escalation) |
-| **Workflow Automation** | Building **Jira integration** and automated email communication modules for end-to-end ticket management |
-
-<br/>
-
 <div align="center">
 
-#### **Junior Agentic AI Developer — SmaranAI.in** *(Nov 2025 – Jan 2026)*
+<img src="./assets/bento-projects.svg" alt="Selected Engineering Work — Bento Grid" width="100%"/>
 
 </div>
 
-- Developed applied **Agentic AI workflows** and **LLM integration pipelines** in a collaborative engineering team, focusing on context-aware reasoning and reliable execution.
+<br/>
 
----
+## 🧑‍💻 Experience
 
-## 🛠️ Tech Stack
+| Role & Organization | Period | Highlights |
+| :--- | :--- | :--- |
+| **AI Intern** — Infosys Springboard *(SupportPilot)* | Ongoing | Developing an AI-powered customer support & ticket resolution platform using **Python, FastAPI, ML classification, ChromaDB + Ollama multi-agent RAG**, Jira integration, and automated email workflows. |
+| **Junior Agentic AI Developer** — SmaranAI.in | Nov 2025 – Jan 2026 | Built applied **Agentic AI workflows** and **LLM integration pipelines** in a collaborative engineering team. |
+
+<br/>
+
+## 🛠️ Engineering Stack
 
 <div align="center">
 <table width="100%">
   <tr>
     <td align="center" width="25%"><b>Languages</b></td>
-    <td align="center" width="25%"><b>AI, ML & Agents</b></td>
-    <td align="center" width="25%"><b>Backend & Data</b></td>
-    <td align="center" width="25%"><b>Cloud & DevOps</b></td>
+    <td align="center" width="25%"><b>AI, ML &amp; Agents</b></td>
+    <td align="center" width="25%"><b>Backend &amp; Data</b></td>
+    <td align="center" width="25%"><b>Cloud &amp; DevOps</b></td>
   </tr>
   <tr>
     <td align="center" valign="top">
@@ -134,55 +96,7 @@ I focus on **engineering intelligence as a reliable system**, where software and
 </table>
 </div>
 
----
-
-## 🤖 Selected Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🔹 [RiseAhead Platform](https://riseahead333.in)
-> **Stack:** FastAPI, Docker, Neon PostgreSQL, GitHub Actions CI, Render
-
-- Deployed an open-source platform on a custom `.IN` domain with DNS, HTTPS/TLS, and automated CI/CD.
-- Built a **4-language online compiler** (Python 3, JavaScript, C++17, Java) and **9,881+ chapter-indexed questions**.
-- Implemented Neon PostgreSQL persistence, leaderboard scoring, and Brevo email OTP verification.
-
-</td>
-<td width="50%" valign="top">
-
-### 🔹 Multilingual Disease Prediction System *(Prototype)*
-> **Stack:** Python, NLP
-
-- Built a multilingual NLP diagnostic prototype designed to interpret diverse user symptom inputs.
-- Focused on improving localized accessibility across languages through language-aware NLP processing.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔹 AI-Powered Chatbot
-> **Stack:** Hugging Face APIs, LLMs
-
-- Integrated Hugging Face inference APIs into an interactive real-time chatbot.
-- Evaluated output consistency and response quality across varied prompt structures.
-
-</td>
-<td width="50%" valign="top">
-
-### 🔹 Solar Power Plant Data Analysis
-> **Stack:** Python, Pandas, Data Visualization
-
-- Developed a Python data pipeline analyzing solar generation and weather datasets.
-- Identified plant efficiency patterns and visualized operational performance trends.
-
-</td>
-</tr>
-</table>
-
----
+<br/>
 
 ## 🎓 Education, Leadership & Certifications
 
@@ -190,112 +104,40 @@ I focus on **engineering intelligence as a reliable system**, where software and
 <tr>
 <td width="50%" valign="top">
 
-### 🏛️ Education & Leadership
-- **MITS Gwalior** — B.Tech in Mathematics & Computing Engineering *(2023 – Present)*
+**Education & Campus Leadership**
+- **MITS Gwalior** — B.Tech, Mathematics & Computing Engineering *(2023 – Present)*
 - **Startup Cell, MITS** — Executive *(2024 – Present)*
 - **Soft Civil Club, MITS** — Technical Lead *(2024 – Present)*
-- Lead student technical initiatives, hands-on workshops, and campus outreach activities.
 
 </td>
 <td width="50%" valign="top">
 
-### 📜 Certifications
-- 🏅 **5-Day Generative AI Intensive**
-- 🏅 **Applied Accelerated Artificial Intelligence**
-- 🏅 **Introduction to Large Language Models (LLMs)**
-- 🏅 **GPU Architectures and Programming**
+**Certifications**
+- 5-Day Generative AI Intensive
+- Applied Accelerated Artificial Intelligence
+- Introduction to Large Language Models (LLMs)
+- GPU Architectures and Programming
 
 </td>
 </tr>
 </table>
 
----
+<br/>
+
+## 📈 GitHub Telemetry
 
 <div align="center">
 
-## 🧭 How I Think About Agents
+<img src="https://github-readme-stats.vercel.app/api?username=Sahusaksham333&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github" height="175"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahusaksham333&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" height="175"/>
 
-<code><strong>Agents != Chatbots</strong></code>
-<br/>
-<em>They are decision-makers operating under uncertainty, constraints, and feedback.</em>
+<br/><br/>
 
-<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sahusaksham333&bg_color=0D1117&color=58A6FF&line=A371F7&point=3FB950&area=true&hide_border=true" width="98%"/>
 
-| Explicit State | Observable Actions | Evaluatable Outcomes | Controlled Autonomy |
-| :---: | :---: | :---: | :---: |
-| 🗂️ | 🕹️ | 📊 | 🔒 |
+<br/><br/>
 
-</div>
-
----
-
-## 📈 GitHub Contributions & Engineering Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sahusaksham333&show_icons=true&include_all_commits=true&count_private=true&theme=midnight-purple&hide_border=true&rank_icon=github" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahusaksham333&layout=compact&langs_count=8&theme=midnight-purple&hide_border=true" height="180"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 🟣 Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sahusaksham333&theme=github-compact&hide_border=true&area=true" width="95%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 🔨 Building. Experimenting. Contributing.
-
-<table width="90%">
-<tr>
-<td align="center">
-<b>💻 Build</b><br/>
-AI systems & full-stack products
-</td>
-
-<td align="center">
-<b>🧪 Experiment</b><br/>
-Agentic AI & ML research
-</td>
-
-<td align="center">
-<b>🔧 Improve</b><br/>
-Iterative engineering & evaluation
-</td>
-
-<td align="center">
-<b>🌐 Contribute</b><br/>
-Open-source & developer ecosystem
-</td>
-</tr>
-</table>
-
-<br/>
-
-<code>BUILD → EXPERIMENT → EVALUATE → CONTRIBUTE → REPEAT</code>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/Sahusaksham333?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Sahusaksham333">
-<img src="https://img.shields.io/badge/GitHub_Profile-58A6FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="./assets/footer-wave.svg" alt="Build, Experiment, Evaluate, Contribute, Repeat" width="100%"/>
 
 <br/><br/>
 

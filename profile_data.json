@@ -1,0 +1,131 @@
+{
+  "name": "Saksham Sahu",
+  "handle": "Sahusaksham333",
+  "headline": "Software, AI/ML & Full-Stack Developer",
+  "education": {
+    "institution": "MITS Gwalior",
+    "degree": "B.Tech, Mathematics & Computing Engineering",
+    "period": "2023 - Present",
+    "cgpa": "7.04"
+  },
+  "status": "OPEN TO SOFTWARE · AI/ML · APPLIED RESEARCH",
+  "links": {
+    "portfolio": "https://sahusaksham333.github.io/_/",
+    "riseahead": "https://riseahead333.in",
+    "github": "https://github.com/Sahusaksham333",
+    "linkedin": "https://linkedin.com/in/sakshamsahu333",
+    "kaggle": "https://www.kaggle.com/sakshamsahu333",
+    "email": "mailto:sahusaksham333@gmail.com"
+  },
+  "experience": [
+    {
+      "role": "AI Intern",
+      "company": "Infosys Springboard",
+      "domain": "AI, ML & Agentic AI",
+      "period": "Ongoing",
+      "project": "SupportPilot",
+      "summary": "AI-Powered Customer Support & Ticket Resolution Agent built with FastAPI, ML classification, multi-agent RAG (ChromaDB + Ollama), Jira integration, and automated email workflows."
+    },
+    {
+      "role": "Junior Agentic AI Developer",
+      "company": "SmaranAI.in",
+      "domain": "Agentic AI & LLMs",
+      "period": "Nov 2025 - Jan 2026",
+      "summary": "Developed applied Agentic AI workflows and LLM integration pipelines in a collaborative engineering team."
+    }
+  ],
+  "architecture_pipeline": [
+    {
+      "step": "01",
+      "title": "INGEST & CLASSIFY",
+      "tech": "FastAPI + Scikit-learn",
+      "detail": "Priority prediction & ticket triage"
+    },
+    {
+      "step": "02",
+      "title": "RAG RETRIEVAL",
+      "tech": "ChromaDB + Ollama",
+      "detail": "Knowledge-base semantic lookup"
+    },
+    {
+      "step": "03",
+      "title": "AGENT DIAGNOSIS",
+      "tech": "Multi-Agent Router",
+      "detail": "Root-cause reasoning & planning"
+    },
+    {
+      "step": "04",
+      "title": "GUARDRAILS",
+      "tech": "Validation Layer",
+      "detail": "Resolution check & escalation"
+    },
+    {
+      "step": "05",
+      "title": "ACTION DISPATCH",
+      "tech": "Jira + Email Ops",
+      "detail": "End-to-end ticket closure"
+    }
+  ],
+  "projects": [
+    {
+      "id": "riseahead",
+      "badge": "PRODUCTION · OPEN SOURCE",
+      "title": "RiseAhead Platform",
+      "subtitle": "riseahead333.in",
+      "accent": "#58A6FF",
+      "bullets": [
+        "4-language online compiler (Python 3, JS, C++17, Java)",
+        "9,881+ chapter-indexed questions on Neon PostgreSQL",
+        "FastAPI, Docker, Render, HTTPS/TLS & GitHub Actions CI"
+      ],
+      "tags": ["FastAPI", "Docker", "PostgreSQL", "CI/CD"]
+    },
+    {
+      "id": "supportpilot",
+      "badge": "INFOSYS SPRINGBOARD · ONGOING",
+      "title": "SupportPilot Agent",
+      "subtitle": "Multi-Agent Ticket Resolution",
+      "accent": "#A371F7",
+      "bullets": [
+        "ML ticket classification, priority & auto-categorization",
+        "Multi-agent RAG troubleshooting via ChromaDB + Ollama",
+        "Automated Jira sync & email communication workflows"
+      ],
+      "tags": ["Agentic AI", "RAG", "ChromaDB", "Ollama"]
+    },
+    {
+      "id": "multilingual-nlp",
+      "badge": "NLP PROTOTYPE",
+      "title": "Multilingual Disease Prediction",
+      "subtitle": "Localized Diagnostic Accessibility",
+      "accent": "#3FB950",
+      "bullets": [
+        "Multilingual NLP pipeline for diverse symptom inputs",
+        "Designed to bridge language barriers in early triage"
+      ],
+      "tags": ["Python", "NLP", "Multilingual"]
+    },
+    {
+      "id": "chatbot-solar",
+      "badge": "LLMS & DATA PIPELINES",
+      "title": "AI Chatbot & Solar Analytics",
+      "subtitle": "Inference Eval & Operational Insights",
+      "accent": "#F0883E",
+      "bullets": [
+        "Real-time Hugging Face LLM chatbot & prompt consistency eval",
+        "Solar plant & weather data pipeline for efficiency trends"
+      ],
+      "tags": ["Hugging Face", "LLMs", "Pandas"]
+    }
+  ],
+  "leadership": [
+    "Startup Cell, MITS — Executive (2024 - Present)",
+    "Soft Civil Club, MITS — Technical Lead (2024 - Present)"
+  ],
+  "certifications": [
+    "5-Day Generative AI Intensive",
+    "Applied Accelerated Artificial Intelligence",
+    "Introduction to Large Language Models (LLMs)",
+    "GPU Architectures and Programming"
+  ]
+}
