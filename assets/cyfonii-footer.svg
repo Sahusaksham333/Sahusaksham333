@@ -1,23 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-labelledby="f-title f-desc">
-  <title id="f-title">Build, Experiment, Evaluate, Contribute, Repeat</title>
-  <desc id="f-desc">Cyfonii animated neon signal wave footer.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 134" width="900" height="134" role="img" aria-labelledby="v3-f-t v3-f-d">
+  <title id="v3-f-t">Build, Experiment, Evaluate, Contribute</title>
+  <desc id="v3-f-d">Aurora wave signature footer for Saksham Sahu.</desc>
   <defs>
-    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.35"/>
-      <stop offset="35%" stop-color="#D8B4FE" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.35"/>
+    <linearGradient id="fEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.6"/>
     </linearGradient>
     <style>
-      .wave { stroke-dasharray: 14 8; animation: wSlide 10s linear infinite; }
-      @keyframes wSlide { from { stroke-dashoffset: 220; } to { stroke-dashoffset: 0; } }
+      .wave { stroke-dasharray: 16 8; animation: wMove 9s linear infinite; }
+      @keyframes wMove { from { stroke-dashoffset: 240; } to { stroke-dashoffset: 0; } }
       @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="130" rx="18" fill="#090B1A" stroke="#353D7A" stroke-width="1.6"/>
-  <text x="450" y="42" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="1.8">BUILD  →  EXPERIMENT  →  EVALUATE  →  CONTRIBUTE  →  REPEAT</text>
-  <text x="450" y="68" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Indore, Madhya Pradesh, India · sahusaksham333@gmail.com · riseahead333.in</text>
-  <path d="M 32 102 Q 160 84 288 102 T 544 102 T 800 102 L 868 102" fill="none" stroke="url(#fWave)" stroke-width="2.8" class="wave"/>
-  <path d="M 32 110 Q 160 94 288 110 T 544 110 T 800 110 L 868 110" fill="none" stroke="#353D7A" stroke-width="1.2" opacity="0.7"/>
+  <rect x="1" y="1" width="898" height="132" rx="22" fill="#050714" stroke="#232B54" stroke-width="1.3"/>
+  <text x="450" y="44" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="2.4">BUILD  ·  EXPERIMENT  ·  EVALUATE  ·  CONTRIBUTE</text>
+  <text x="450" y="70" text-anchor="middle" fill="#A5B4D4" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Indore, Madhya Pradesh, India  ·  sahusaksham333@gmail.com  ·  riseahead333.in</text>
+  <path d="M 36 104 Q 165 86 294 104 T 552 104 T 810 104 L 864 104" fill="none" stroke="url(#fEdge)" stroke-width="2.6" class="wave"/>
+  <path d="M 36 112 Q 165 96 294 112 T 552 112 T 810 112 L 864 112" fill="none" stroke="#232B54" stroke-width="1.1"/>
 </svg>

@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Kaggle-AI_Experiments-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
 </a>
 <a href="mailto:sahusaksham333@gmail.com">
-  <img src="https://img.shields.io/badge/Email-sahusaksham333@gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Collaborate-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<img src="./assets/cyfonii-languages.svg" alt="Most Used Languages & Engineering Stack" width="100%"/>
+<img src="./assets/cyfonii-languages.svg" alt="Most Used Languages & Engineering Ecosystem" width="100%"/>
 
 </div>
 
@@ -42,7 +42,7 @@
 
 <div align="center">
 
-<img src="./assets/cyfonii-projects.svg" alt="Selected Engineering Work" width="100%"/>
+<img src="./assets/cyfonii-projects.svg" alt="Selected Engineering Projects" width="100%"/>
 
 </div>
 
@@ -56,12 +56,12 @@
 
 <br/>
 
-## 📈 GitHub Telemetry & Contribution Activity
+## 📈 Live GitHub Telemetry
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sahusaksham333&background=090B1A&border=353D7A&stroke=353D7A&ring=7C3AED&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D8B4FE&sideLabels=E2E8F0&dates=B8C2E0" alt="GitHub Streak" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sahusaksham333&theme=tokyonight" alt="GitHub Summary Stats" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sahusaksham333&background=050714&border=232B54&stroke=232B54&ring=7C3AED&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C4B5FD&sideLabels=E2E8F0&dates=A5B4D4" alt="GitHub Streak Stats" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sahusaksham333&theme=tokyonight" alt="GitHub Profile Stats" width="49%"/>
 
 <br/><br/>
 
@@ -70,11 +70,11 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sahusaksham333&bg_color=090B1A&color=D8B4FE&line=7C3AED&point=38BDF8&area=true&hide_border=false" alt="GitHub Contribution Activity Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sahusaksham333&bg_color=050714&color=C4B5FD&line=7C3AED&point=38BDF8&area=true&hide_border=false" alt="GitHub Contribution Graph" width="100%"/>
 
 <br/><br/>
 
-<img src="./assets/cyfonii-footer.svg" alt="Build, Experiment, Evaluate, Contribute, Repeat" width="100%"/>
+<img src="./assets/cyfonii-footer.svg" alt="Build, Experiment, Evaluate, Contribute" width="100%"/>
 
 <br/><br/>
 

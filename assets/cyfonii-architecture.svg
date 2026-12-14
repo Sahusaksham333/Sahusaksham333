@@ -1,82 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 416" width="900" height="416" role="img" aria-labelledby="a-title a-desc">
-  <title id="a-title">SupportPilot Multi-Agent RAG Architecture</title>
-  <desc id="a-desc">Spacious 5-stage animated multi-agent architecture for SupportPilot at Infosys Springboard.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 432" width="900" height="432" role="img" aria-labelledby="v3-arch-t v3-arch-d">
+  <title id="v3-arch-t">SupportPilot Multi-Agent RAG Architecture</title>
+  <desc id="v3-arch-d">Glowing animated 5-stage system blueprint for SupportPilot at Infosys Springboard.</desc>
   <defs>
+    <linearGradient id="aEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <radialGradient id="aGlow" cx="15%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
     <style>
-      .flow { stroke-dasharray: 8 6; animation: dashFlow 1.3s linear infinite; }
-      .pulse { animation: pAnim 2.2s ease-in-out infinite; }
-      @keyframes dashFlow { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
-      @keyframes pAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .flow { stroke-dasharray: 7 6; animation: dFlow 1.2s linear infinite; }
+      .pulse { animation: pA 2.2s ease-in-out infinite; }
+      @keyframes dFlow { from { stroke-dashoffset: 26; } to { stroke-dashoffset: 0; } }
+      @keyframes pA { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
       @media (prefers-reduced-motion: reduce) { .flow, .pulse { animation: none; } }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="414" rx="22" fill="#090B1A" stroke="#353D7A" stroke-width="1.6"/>
-  <text x="32" y="38" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">LIVE SYSTEM BLUEPRINT · INFOSYS SPRINGBOARD (ONGOING)</text>
-  <text x="32" y="68" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800">SupportPilot Multi-Agent RAG Pipeline</text>
+  <rect x="1" y="1" width="898" height="430" rx="26" fill="#050714" stroke="url(#aEdge)" stroke-width="1.4"/>
+  <rect x="1" y="1" width="898" height="430" rx="26" fill="url(#aGlow)"/>
 
-  <!-- Animated Row 1 Connectors -->
-  <line x1="288" y1="158" x2="316" y2="158" stroke="#D8B4FE" stroke-width="2.6" class="flow"/>
-  <polygon points="315,152 323,158 315,164" fill="#D8B4FE"/>
-  <line x1="578" y1="158" x2="606" y2="158" stroke="#38BDF8" stroke-width="2.6" class="flow"/>
-  <polygon points="605,152 613,158 605,164" fill="#38BDF8"/>
+  <text x="39" y="42" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">SYSTEM ARCHITECTURE · INFOSYS SPRINGBOARD (ONGOING)</text>
+  <text x="39" y="74" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">SupportPilot Multi-Agent RAG Pipeline</text>
 
-  <!-- Animated Connector from Row 1 to Row 2 -->
-  <path d="M 740 222 L 740 239 L 230 239 L 230 250" fill="none" stroke="#FB923C" stroke-width="2.4" class="flow"/>
-  <polygon points="224,248 230,256 236,248" fill="#FB923C"/>
+  <!-- Animated Flow Connectors -->
+  <line x1="297" y1="166" x2="314" y2="166" stroke="#C4B5FD" stroke-width="2.4" class="flow"/>
+  <polygon points="313,161 321,166 313,171" fill="#C4B5FD"/>
+  <line x1="579" y1="166" x2="596" y2="166" stroke="#38BDF8" stroke-width="2.4" class="flow"/>
+  <polygon points="595,161 603,166 595,171" fill="#38BDF8"/>
 
-  <!-- Animated Row 2 Connector -->
-  <line x1="428" y1="320" x2="466" y2="320" stroke="#34D399" stroke-width="2.6" class="flow"/>
-  <polygon points="464,314 472,320 464,326" fill="#34D399"/>
+  <path d="M 732 230 L 732 249 L 236 249 L 236 263" fill="none" stroke="#FBBF24" stroke-width="2.2" class="flow"/>
+  <polygon points="231,261 236,269 241,261" fill="#FBBF24"/>
 
-  <g transform="translate(32, 94)">
-    <rect x="0" y="0" width="256" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="256" height="4" rx="2" fill="#D8B4FE"/>
-    <circle cx="20" cy="26" r="5" fill="#D8B4FE" class="pulse"/>
-    <text x="34" y="31" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">STAGE 01</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Ingest &amp; Classify</text>
-    <rect x="18" y="69" width="220" height="25" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="28" y="86" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">FastAPI + Scikit-learn</text>
-    <text x="18" y="114" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2">Ticket classification &amp; priority triage</text>
+  <line x1="433" y1="333" x2="460" y2="333" stroke="#34D399" stroke-width="2.4" class="flow"/>
+  <polygon points="459,328 467,333 459,338" fill="#34D399"/>
+
+  <g transform="translate(39, 102)">
+    <rect x="0" y="0" width="258" height="128" rx="18" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="20" y="0" width="76" height="3" rx="1.5" fill="#C4B5FD"/>
+    <circle cx="22" cy="26" r="4.5" fill="#C4B5FD" class="pulse"/>
+    <text x="36" y="30.5" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 01</text>
+    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800">Ingest &amp; Classify</text>
+    <text x="18" y="82" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">FastAPI + Scikit-learn</text>
+    <text x="18" y="108" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Priority prediction &amp; auto-triage</text>
   </g>
-  <g transform="translate(322, 94)">
-    <rect x="0" y="0" width="256" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="256" height="4" rx="2" fill="#38BDF8"/>
-    <circle cx="20" cy="26" r="5" fill="#38BDF8" class="pulse"/>
-    <text x="34" y="31" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">STAGE 02</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">RAG Retrieval</text>
-    <rect x="18" y="69" width="220" height="25" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="28" y="86" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">ChromaDB + Ollama</text>
-    <text x="18" y="114" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2">Knowledge-base semantic troubleshooting</text>
+  <g transform="translate(321, 102)">
+    <rect x="0" y="0" width="258" height="128" rx="18" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="20" y="0" width="76" height="3" rx="1.5" fill="#38BDF8"/>
+    <circle cx="22" cy="26" r="4.5" fill="#38BDF8" class="pulse"/>
+    <text x="36" y="30.5" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 02</text>
+    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800">RAG Retrieval</text>
+    <text x="18" y="82" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">ChromaDB + Ollama</text>
+    <text x="18" y="108" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Semantic knowledge lookup</text>
   </g>
-  <g transform="translate(612, 94)">
-    <rect x="0" y="0" width="256" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="256" height="4" rx="2" fill="#7C3AED"/>
-    <circle cx="20" cy="26" r="5" fill="#7C3AED" class="pulse"/>
-    <text x="34" y="31" fill="#7C3AED" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">STAGE 03</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Multi-Agent Core</text>
-    <rect x="18" y="69" width="220" height="25" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="28" y="86" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Diagnosis Router</text>
-    <text x="18" y="114" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2">Root-cause diagnosis &amp; drafting</text>
+  <g transform="translate(603, 102)">
+    <rect x="0" y="0" width="258" height="128" rx="18" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="20" y="0" width="76" height="3" rx="1.5" fill="#E879F9"/>
+    <circle cx="22" cy="26" r="4.5" fill="#E879F9" class="pulse"/>
+    <text x="36" y="30.5" fill="#E879F9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 03</text>
+    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800">Multi-Agent Core</text>
+    <text x="18" y="82" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Diagnosis Router</text>
+    <text x="18" y="108" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Root-cause reasoning &amp; draft</text>
   </g>
-  <g transform="translate(32, 256)">
-    <rect x="0" y="0" width="396" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="396" height="4" rx="2" fill="#FB923C"/>
-    <circle cx="20" cy="26" r="5" fill="#FB923C" class="pulse"/>
-    <text x="34" y="31" fill="#FB923C" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">STAGE 04</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700">Validation Guardrails</text>
-    <rect x="18" y="69" width="360" height="25" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="28" y="86" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Verification &amp; Escalation</text>
-    <text x="18" y="114" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Validates responses &amp; escalates uncertain tickets</text>
+  <g transform="translate(39, 270)">
+    <rect x="0" y="0" width="394" height="126" rx="18" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="20" y="0" width="96" height="3" rx="1.5" fill="#FBBF24"/>
+    <circle cx="22" cy="26" r="4.5" fill="#FBBF24" class="pulse"/>
+    <text x="36" y="30.5" fill="#FBBF24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 04</text>
+    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="800">Validation Guardrails</text>
+    <text x="18" y="82" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">Verification &amp; Escalation</text>
+    <text x="18" y="108" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Checks grounding &amp; escalates edge cases</text>
   </g>
-  <g transform="translate(472, 256)">
-    <rect x="0" y="0" width="396" height="128" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="396" height="4" rx="2" fill="#34D399"/>
-    <circle cx="20" cy="26" r="5" fill="#34D399" class="pulse"/>
-    <text x="34" y="31" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">STAGE 05</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700">Action Dispatch</text>
-    <rect x="18" y="69" width="360" height="25" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="28" y="86" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Jira + Email Automation</text>
-    <text x="18" y="114" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">End-to-end ticket sync &amp; customer notifications</text>
+  <g transform="translate(467, 270)">
+    <rect x="0" y="0" width="394" height="126" rx="18" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="20" y="0" width="96" height="3" rx="1.5" fill="#34D399"/>
+    <circle cx="22" cy="26" r="4.5" fill="#34D399" class="pulse"/>
+    <text x="36" y="30.5" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 05</text>
+    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="800">Action Dispatch</text>
+    <text x="18" y="82" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">Jira + Automated Email</text>
+    <text x="18" y="108" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">End-to-end ticket lifecycle sync</text>
   </g>
 </svg>

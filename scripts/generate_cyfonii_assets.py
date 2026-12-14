@@ -1,15 +1,11 @@
-"""Cyfonii Ultra-Clear Animated SVG Generator for Saksham Sahu's GitHub Profile.
+"""Cyfonii Editorial Glass v3 — Senior Graphics Designer SVG Suite for GitHub Profile.
 
-Designed specifically for GitHub's native ~896px README column (viewBox width = 900)
-so typography renders at full 1:1 legibility with high-contrast text and generous height.
-
-Generates 6 GitHub-safe animated SVGs inside assets/:
-  1. cyfonii-hero.svg
-  2. cyfonii-architecture.svg
-  3. cyfonii-projects.svg
-  4. cyfonii-languages.svg
-  5. cyfonii-roadmap.svg
-  6. cyfonii-footer.svg
+Designed at GitHub's native 900px README width with:
+  - Deep obsidian-void canvas (#050714) + multi-stop aurora mesh gradients
+  - Specular 1px glass-edge borders (top-left bright highlight fading to dark)
+  - Asymmetric Apple/Linear/Vercel Bento layouts (breaking monotonous 2x2 grids)
+  - Crisp 14px-54px high-contrast typography (#FFFFFF / #E2E8F0)
+  - Zero CGPA and zero school entries
 """
 
 from __future__ import annotations
@@ -19,20 +15,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# High-contrast Cyfonii Cosmic Glass Palette
-BG = "#090B1A"
-SURFACE = "#131736"
-SURFACE_HI = "#1B214D"
-BORDER = "#353D7A"
-BORDER_GLOW = "#7C4DFF"
+# Editorial Obsidian-Aurora Palette
+VOID = "#050714"
+CARD = "#0C1026"
+CARD_HI = "#141A3B"
+HAIRLINE = "#232B54"
 VIOLET = "#7C3AED"
-VIOLET_LIGHT = "#D8B4FE"
+VIOLET_SOFT = "#C4B5FD"
+MAGENTA = "#E879F9"
 CYAN = "#38BDF8"
 EMERALD = "#34D399"
-AMBER = "#FB923C"
-TEXT_MAIN = "#FFFFFF"
-TEXT_BODY = "#E2E8F0"
-TEXT_SUB = "#B8C2E0"
+AMBER = "#FBBF24"
+WHITE = "#FFFFFF"
+BODY = "#E2E8F0"
+MUTED = "#A5B4D4"
 
 FONT_DISPLAY = "'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
 FONT_BODY = "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
@@ -44,271 +40,320 @@ def esc(val: str) -> str:
 
 
 def render_hero() -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="h-title h-desc">
-  <title id="h-title">Saksham Sahu — Software, AI/ML &amp; Full-Stack Developer</title>
-  <desc id="h-desc">Cyfonii cosmic glass GitHub profile hero banner for Saksham Sahu at MITS Gwalior.</desc>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 456" width="900" height="456" role="img" aria-labelledby="v3-hero-t v3-hero-d">
+  <title id="v3-hero-t">Saksham Sahu — Software, AI/ML &amp; Full-Stack Developer</title>
+  <desc id="v3-hero-d">Editorial aurora glass GitHub profile hero banner for Saksham Sahu, B.Tech Mathematics and Computing at MITS Gwalior.</desc>
   <defs>
-    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090B1A"/>
-      <stop offset="55%" stop-color="#11163A"/>
-      <stop offset="100%" stop-color="#090B1A"/>
+    <linearGradient id="bgVoid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050714"/>
+      <stop offset="50%" stop-color="#0A0E29"/>
+      <stop offset="100%" stop-color="#050714"/>
     </linearGradient>
-    <linearGradient id="hAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="{VIOLET}"/>
-      <stop offset="55%" stop-color="{VIOLET_LIGHT}"/>
-      <stop offset="100%" stop-color="{CYAN}"/>
+    <radialGradient id="auroraA" cx="12%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraB" cx="84%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraC" cx="55%" cy="98%" r="45%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.48"/>
+      <stop offset="40%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
     </linearGradient>
-    <radialGradient id="hOrb1" cx="14%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="{VIOLET}" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="{VIOLET}" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="hOrb2" cx="84%" cy="46%" r="45%">
-      <stop offset="0%" stop-color="{CYAN}" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="{CYAN}" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="hDots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="{VIOLET_LIGHT}" opacity="0.16"/>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="prismFaceA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="prismFaceB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="prismTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.65"/>
+    </linearGradient>
+    <pattern id="fineGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#C4B5FD" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
     <style>
-      .pulse {{ animation: pAnim 2.2s ease-in-out infinite; }}
-      .spin1 {{ transform-origin: 736px 168px; animation: spinA 20s linear infinite; }}
-      .spin2 {{ transform-origin: 736px 168px; animation: spinB 15s linear infinite; }}
-      @keyframes pAnim {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
-      @keyframes spinA {{ from {{ transform: rotate(0deg); }} to {{ transform: rotate(360deg); }} }}
-      @keyframes spinB {{ from {{ transform: rotate(360deg); }} to {{ transform: rotate(0deg); }} }}
-      @media (prefers-reduced-motion: reduce) {{ .pulse, .spin1, .spin2 {{ animation: none; }} }}
+      .pulse {{ animation: pGlow 2.4s ease-in-out infinite; }}
+      .orbit1 {{ transform-origin: 734px 170px; animation: rotA 22s linear infinite; }}
+      .orbit2 {{ transform-origin: 734px 170px; animation: rotB 16s linear infinite; }}
+      .float {{ animation: flt 5s ease-in-out infinite; }}
+      @keyframes pGlow {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.38; }} }}
+      @keyframes rotA {{ from {{ transform: rotate(0deg); }} to {{ transform: rotate(360deg); }} }}
+      @keyframes rotB {{ from {{ transform: rotate(360deg); }} to {{ transform: rotate(0deg); }} }}
+      @keyframes flt {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-5px); }} }}
+      @media (prefers-reduced-motion: reduce) {{ .pulse, .orbit1, .orbit2, .float {{ animation: none; }} }}
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hBg)" stroke="{BORDER}" stroke-width="1.6"/>
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hDots)"/>
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hOrb1)"/>
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hOrb2)"/>
-  <rect x="24" y="1" width="852" height="4" rx="2" fill="url(#hAccent)"/>
+  <!-- Canvas & Aurora Mesh -->
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#bgVoid)" stroke="url(#glassEdge)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#fineGrid)"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#auroraA)"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#auroraB)"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#auroraC)"/>
 
-  <!-- Status Pill -->
-  <g transform="translate(36, 34)">
-    <rect x="0" y="0" width="440" height="34" rx="17" fill="{SURFACE}" stroke="{BORDER_GLOW}" stroke-width="1.2"/>
-    <circle cx="20" cy="17" r="5.5" fill="{EMERALD}" class="pulse"/>
-    <text x="36" y="21.5" fill="{TEXT_MAIN}" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" letter-spacing="0.6">OPEN TO SOFTWARE · AI/ML · APPLIED RESEARCH</text>
+  <!-- Availability Eyebrow -->
+  <g transform="translate(42, 38)">
+    <rect x="0" y="0" width="430" height="32" rx="16" fill="#0F1433" fill-opacity="0.88" stroke="#7C3AED" stroke-opacity="0.65" stroke-width="1.1"/>
+    <circle cx="18" cy="16" r="5" fill="{EMERALD}" class="pulse"/>
+    <text x="34" y="20.5" fill="#F1F5F9" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="0.7">AVAILABLE · SOFTWARE · AI/ML · APPLIED RESEARCH</text>
   </g>
 
-  <!-- Main Heading & Bio -->
-  <text x="36" y="124" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="46" font-weight="800" letter-spacing="-0.5">SAKSHAM SAHU</text>
-  <text x="36" y="160" fill="{CYAN}" font-family="{FONT_BODY}" font-size="20" font-weight="700">Software, AI/ML &amp; Full-Stack Developer</text>
-  <text x="36" y="194" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="15">B.Tech, Mathematics &amp; Computing · MITS Gwalior (2023 – Present)</text>
-  <text x="36" y="220" fill="{TEXT_SUB}" font-family="{FONT_BODY}" font-size="14">Building Agentic AI workflows, RAG pipelines, multilingual NLP &amp; cloud systems.</text>
-  <text x="36" y="244" fill="{VIOLET_LIGHT}" font-family="{FONT_MONO}" font-size="13" font-weight="600">Indore, Madhya Pradesh, India · sahusaksham333@gmail.com</text>
+  <!-- Oversized Editorial Typography -->
+  <text x="42" y="134" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="54" font-weight="900" letter-spacing="-1.2">SAKSHAM SAHU</text>
+  <text x="42" y="174" fill="{CYAN}" font-family="{FONT_BODY}" font-size="21" font-weight="700">Software, AI/ML &amp; Full-Stack Developer</text>
+  <text x="42" y="210" fill="{BODY}" font-family="{FONT_BODY}" font-size="15.5">Engineering autonomous multi-agent RAG workflows, multilingual NLP,</text>
+  <text x="42" y="234" fill="{BODY}" font-family="{FONT_BODY}" font-size="15.5">and cloud-deployed backend infrastructure.</text>
+  <text x="42" y="268" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="13" font-weight="600">B.Tech Mathematics &amp; Computing · MITS Gwalior · Indore, India</text>
 
-  <!-- Right Orbital Core Showcase -->
-  <g>
-    <rect x="614" y="34" width="250" height="248" rx="20" fill="{SURFACE}" stroke="{BORDER_GLOW}" stroke-width="1.4"/>
-    <ellipse cx="739" cy="148" rx="88" ry="40" fill="none" stroke="{VIOLET}" stroke-width="2.2" opacity="0.75" class="spin1"/>
-    <ellipse cx="739" cy="148" rx="88" ry="40" fill="none" stroke="{CYAN}" stroke-width="2" opacity="0.75" class="spin2"/>
-    <polygon points="739,94 784,121 784,175 739,202 694,175 694,121" fill="{SURFACE_HI}" stroke="url(#hAccent)" stroke-width="2.4"/>
-    <circle cx="739" cy="148" r="14" fill="url(#hAccent)" class="pulse"/>
-    <rect x="634" y="226" width="210" height="38" rx="10" fill="#0B0F29" stroke="{BORDER}" stroke-width="1"/>
-    <text x="739" y="250" text-anchor="middle" fill="{VIOLET_LIGHT}" font-family="{FONT_MONO}" font-size="12.5" font-weight="700">AGENTS != CHATBOTS</text>
+  <!-- Right 3D Isometric Glass Neural Prism -->
+  <g class="float">
+    <ellipse cx="734" cy="170" rx="108" ry="44" fill="none" stroke="{VIOLET}" stroke-width="1.8" stroke-opacity="0.65" class="orbit1"/>
+    <ellipse cx="734" cy="170" rx="108" ry="44" fill="none" stroke="{CYAN}" stroke-width="1.6" stroke-opacity="0.65" class="orbit2"/>
+    <!-- Isometric Cube Facets -->
+    <polygon points="734,88 802,126 734,164 666,126" fill="url(#prismTop)" stroke="#F5F3FF" stroke-opacity="0.6" stroke-width="1.2"/>
+    <polygon points="666,126 734,164 734,244 666,206" fill="url(#prismFaceA)" stroke="#C4B5FD" stroke-opacity="0.45" stroke-width="1.2"/>
+    <polygon points="802,126 734,164 734,244 802,206" fill="url(#prismFaceB)" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.2"/>
+    <!-- Inner Glowing Core -->
+    <polygon points="734,132 764,149 734,166 704,149" fill="#FFFFFF" fill-opacity="0.75"/>
+    <circle cx="734" cy="166" r="11" fill="{CYAN}" class="pulse"/>
+    <!-- Floating Nodes -->
+    <circle cx="640" cy="116" r="4.5" fill="{VIOLET_SOFT}" class="pulse"/>
+    <circle cx="826" cy="214" r="4.5" fill="{CYAN}" class="pulse"/>
+    <circle cx="816" cy="108" r="3.5" fill="{EMERALD}"/>
   </g>
 
-  <!-- Bottom 3 High-Contrast KPI Cards -->
-  <g transform="translate(36, 306)">
-    <rect x="0" y="0" width="262" height="90" rx="14" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.3"/>
-    <rect x="0" y="0" width="262" height="4" rx="2" fill="{CYAN}"/>
-    <text x="18" y="38" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="24" font-weight="800">9,881+</text>
-    <text x="18" y="61" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Indexed Questions</text>
-    <text x="18" y="79" fill="{TEXT_SUB}" font-family="{FONT_MONO}" font-size="11.5">riseahead333.in · Neon PG</text>
+  <!-- Subtle Floating Tag under Prism -->
+  <g transform="translate(626, 266)">
+    <rect x="0" y="0" width="216" height="32" rx="16" fill="#0D1230" fill-opacity="0.9" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <text x="108" y="20.5" text-anchor="middle" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="12" font-weight="700">AGENTS != CHATBOTS</text>
+  </g>
 
-    <rect x="283" y="0" width="262" height="90" rx="14" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.3"/>
-    <rect x="283" y="0" width="262" height="4" rx="2" fill="{VIOLET_LIGHT}"/>
-    <text x="301" y="38" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="24" font-weight="800">4-Language</text>
-    <text x="301" y="61" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Online Compiler Engine</text>
-    <text x="301" y="79" fill="{TEXT_SUB}" font-family="{FONT_MONO}" font-size="11.5">Python · JS · C++17 · Java</text>
+  <!-- Bottom Editorial Metric Dock (Hairline Dividers, Zero Box Fatigue) -->
+  <g transform="translate(42, 330)">
+    <rect x="0" y="0" width="816" height="92" rx="18" fill="#0B0F28" fill-opacity="0.82" stroke="url(#glassEdge)" stroke-width="1.1"/>
+    <line x1="272" y1="18" x2="272" y2="74" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <line x1="544" y1="18" x2="544" y2="74" stroke="{HAIRLINE}" stroke-width="1.2"/>
 
-    <rect x="566" y="0" width="262" height="90" rx="14" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.3"/>
-    <rect x="566" y="0" width="262" height="4" rx="2" fill="{EMERALD}"/>
-    <text x="584" y="38" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="21" font-weight="800">AI Intern</text>
-    <text x="584" y="61" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Infosys Springboard</text>
-    <text x="584" y="79" fill="{TEXT_SUB}" font-family="{FONT_MONO}" font-size="11.5">SupportPilot · Multi-Agent RAG</text>
+    <text x="26" y="38" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="25" font-weight="800">9,881+</text>
+    <text x="26" y="60" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Indexed Questions</text>
+    <text x="26" y="78" fill="{CYAN}" font-family="{FONT_MONO}" font-size="11.5">riseahead333.in · Neon PG</text>
+
+    <text x="298" y="38" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="25" font-weight="800">4-Lang</text>
+    <text x="298" y="60" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Online Compiler Engine</text>
+    <text x="298" y="78" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="11.5">Python 3 · JS · C++17 · Java</text>
+
+    <text x="570" y="38" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="22" font-weight="800">AI Intern</text>
+    <text x="570" y="60" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Infosys Springboard</text>
+    <text x="570" y="78" fill="{EMERALD}" font-family="{FONT_MONO}" font-size="11.5">SupportPilot · Multi-Agent RAG</text>
   </g>
 </svg>
 """
 
 
 def render_languages() -> str:
-    """900x490 Most Used Languages & Core Stack with crisp vector language symbols."""
-    # 6 primary languages in a 3x2 grid with custom vector icons + proficiency visual bars
+    """900x504 Sculpted Glass Language Symbols + 3-Lane Ecosystem Dock."""
     langs = [
-        ("Python", "AI, ML, FastAPI & RAG", "#3776AB", "#FFD43B", 95, "PY"),
-        ("C++", "DSA, Algorithms & Compilers", "#00599C", "#659AD2", 86, "C++"),
-        ("JavaScript", "Full-Stack & Web UI", "#F7DF1E", "#FDE047", 82, "JS"),
-        ("SQL", "Neon PostgreSQL & FTS5", "#336791", "#60A5FA", 84, "SQL"),
-        ("C", "Core CS & Systems", "#5C6BC0", "#A5B4FC", 78, "C"),
-        ("R", "Statistical Computing", "#276DC3", "#93C5FD", 72, "R"),
+        ("Python", "AI, FastAPI & RAG", "#38BDF8", "#FACC15", "PY"),
+        ("C++", "DSA & Compilers", "#60A5FA", "#2563EB", "C++"),
+        ("JavaScript", "Web UI & Tooling", "#FACC15", "#F59E0B", "JS"),
+        ("SQL", "Neon PG & FTS5", "#38BDF8", "#818CF8", "SQL"),
+        ("C", "Systems & Core CS", "#A5B4FC", "#6366F1", "C"),
+        ("R", "Data & Statistics", "#93C5FD", "#3B82F6", "R"),
     ]
 
-    def icon_svg(code: str, primary: str, glow: str) -> str:
+    def emblem(code: str, c1: str, c2: str) -> str:
         if code == "PY":
             return f"""
-      <rect x="0" y="0" width="46" height="46" rx="12" fill="{primary}" fill-opacity="0.22" stroke="{glow}" stroke-width="1.4"/>
-      <path d="M 23 10 C 16 10 16 13.5 16 16 L 23 16 L 23 18 L 13.5 18 C 11 18 10 20 10 23 C 10 26 11 28 13.5 28 L 16 28 L 16 25 C 16 22.5 18 20.5 20.5 20.5 L 27 20.5 C 29 20.5 30 19 30 17 L 30 13.5 C 30 11 28 10 23 10 Z" fill="#38BDF8"/>
-      <path d="M 23 36 C 30 36 30 32.5 30 30 L 23 30 L 23 28 L 32.5 28 C 35 28 36 26 36 23 C 36 20 35 18 32.5 18 L 30 18 L 30 21 C 30 23.5 28 25.5 25.5 25.5 L 19 25.5 C 17 25.5 16 27 16 29 L 16 32.5 C 16 35 18 36 23 36 Z" fill="#FACC15"/>
-      <circle cx="19.5" cy="13.5" r="1.4" fill="#090B1A"/>
-      <circle cx="26.5" cy="32.5" r="1.4" fill="#090B1A"/>"""
+      <rect x="0" y="0" width="52" height="52" rx="14" fill="#0F172A" stroke="{c1}" stroke-opacity="0.55" stroke-width="1.3"/>
+      <path d="M 26 11 C 18.5 11 18.5 14.8 18.5 17.5 L 26 17.5 L 26 19.5 L 15.5 19.5 C 12.5 19.5 11 22 11 25.5 C 11 29 12.5 31.5 15.5 31.5 L 18.5 31.5 L 18.5 28 C 18.5 25 21 22.8 24 22.8 L 31 22.8 C 33 22.8 34.5 21.2 34.5 19 L 34.5 14.8 C 34.5 12 32 11 26 11 Z" fill="#38BDF8"/>
+      <path d="M 26 41 C 33.5 41 33.5 37.2 33.5 34.5 L 26 34.5 L 26 32.5 L 36.5 32.5 C 39.5 32.5 41 30 41 26.5 C 41 23 39.5 20.5 36.5 20.5 L 33.5 20.5 L 33.5 24 C 33.5 27 31 29.2 28 29.2 L 21 29.2 C 19 29.2 17.5 30.8 17.5 33 L 17.5 37.2 C 17.5 40 20 41 26 41 Z" fill="#FACC15"/>
+      <circle cx="22" cy="14.8" r="1.6" fill="#050714"/>
+      <circle cx="30" cy="37.2" r="1.6" fill="#050714"/>"""
         if code == "C++":
             return f"""
-      <rect x="0" y="0" width="46" height="46" rx="12" fill="{primary}" fill-opacity="0.25" stroke="{glow}" stroke-width="1.4"/>
-      <polygon points="23,7 37,15 37,31 23,39 9,31 9,15" fill="#1D4ED8" stroke="{glow}" stroke-width="1.3"/>
-      <text x="23" y="27.5" text-anchor="middle" fill="#FFFFFF" font-family="{FONT_MONO}" font-size="12.5" font-weight="800">C++</text>"""
+      <rect x="0" y="0" width="52" height="52" rx="14" fill="#0F172A" stroke="{c1}" stroke-opacity="0.55" stroke-width="1.3"/>
+      <polygon points="26,8 42,17 42,35 26,44 10,35 10,17" fill="#1D4ED8" stroke="#93C5FD" stroke-width="1.3"/>
+      <text x="26" y="31" text-anchor="middle" fill="#FFFFFF" font-family="{FONT_MONO}" font-size="13.5" font-weight="800">C++</text>"""
         if code == "JS":
             return f"""
-      <rect x="0" y="0" width="46" height="46" rx="12" fill="#F7DF1E" stroke="#FEF08A" stroke-width="1.4"/>
-      <text x="25" y="34" text-anchor="middle" fill="#090B1A" font-family="{FONT_DISPLAY}" font-size="20" font-weight="800">JS</text>"""
+      <rect x="0" y="0" width="52" height="52" rx="14" fill="#FACC15" stroke="#FEF08A" stroke-width="1.3"/>
+      <text x="29" y="38" text-anchor="middle" fill="#050714" font-family="{FONT_DISPLAY}" font-size="22" font-weight="900">JS</text>"""
         if code == "SQL":
             return f"""
-      <rect x="0" y="0" width="46" height="46" rx="12" fill="{primary}" fill-opacity="0.25" stroke="{glow}" stroke-width="1.4"/>
-      <ellipse cx="23" cy="14" rx="11" ry="4.2" fill="none" stroke="{glow}" stroke-width="2"/>
-      <path d="M 12 14 L 12 31 C 12 33.4 17 35.2 23 35.2 C 29 35.2 34 33.4 34 31 L 34 14" fill="none" stroke="{glow}" stroke-width="2"/>
-      <path d="M 12 22.5 C 12 24.9 17 26.7 23 26.7 C 29 26.7 34 24.9 34 22.5" fill="none" stroke="{glow}" stroke-width="1.6"/>"""
+      <rect x="0" y="0" width="52" height="52" rx="14" fill="#0F172A" stroke="{c1}" stroke-opacity="0.55" stroke-width="1.3"/>
+      <ellipse cx="26" cy="15.5" rx="12.5" ry="4.8" fill="none" stroke="#38BDF8" stroke-width="2.1"/>
+      <path d="M 13.5 15.5 L 13.5 35 C 13.5 37.8 19.1 40 26 40 C 32.9 40 38.5 37.8 38.5 35 L 38.5 15.5" fill="none" stroke="#38BDF8" stroke-width="2.1"/>
+      <path d="M 13.5 25.2 C 13.5 28 19.1 30.2 26 30.2 C 32.9 30.2 38.5 28 38.5 25.2" fill="none" stroke="#818CF8" stroke-width="1.8"/>"""
         if code == "C":
             return f"""
-      <rect x="0" y="0" width="46" height="46" rx="12" fill="{primary}" fill-opacity="0.25" stroke="{glow}" stroke-width="1.4"/>
-      <polygon points="23,7 37,15 37,31 23,39 9,31 9,15" fill="#3730A3" stroke="{glow}" stroke-width="1.3"/>
-      <text x="23" y="29" text-anchor="middle" fill="#FFFFFF" font-family="{FONT_DISPLAY}" font-size="18" font-weight="800">C</text>"""
+      <rect x="0" y="0" width="52" height="52" rx="14" fill="#0F172A" stroke="{c1}" stroke-opacity="0.55" stroke-width="1.3"/>
+      <polygon points="26,8 42,17 42,35 26,44 10,35 10,17" fill="#4338CA" stroke="#C7D2FE" stroke-width="1.3"/>
+      <text x="26" y="32.5" text-anchor="middle" fill="#FFFFFF" font-family="{FONT_DISPLAY}" font-size="20" font-weight="900">C</text>"""
         return f"""
-      <rect x="0" y="0" width="46" height="46" rx="12" fill="{primary}" fill-opacity="0.25" stroke="{glow}" stroke-width="1.4"/>
-      <ellipse cx="21" cy="24" rx="13" ry="9" fill="none" stroke="{glow}" stroke-width="2"/>
-      <text x="25" y="30" text-anchor="middle" fill="#FFFFFF" font-family="{FONT_DISPLAY}" font-size="18" font-weight="800">R</text>"""
+      <rect x="0" y="0" width="52" height="52" rx="14" fill="#0F172A" stroke="{c1}" stroke-opacity="0.55" stroke-width="1.3"/>
+      <ellipse cx="23" cy="26" rx="14.5" ry="10" fill="none" stroke="#93C5FD" stroke-width="2.2"/>
+      <text x="28" y="33" text-anchor="middle" fill="#FFFFFF" font-family="{FONT_DISPLAY}" font-size="20" font-weight="900">R</text>"""
 
-    cw, ch, gx, gy, sx, sy = 264, 128, 22, 20, 32, 92
-    cards = []
-    for idx, (name, role, primary, glow, pct, code) in enumerate(langs):
+    cw, ch, gx, gy, sx, sy = 262, 92, 18, 16, 39, 98
+    tiles = []
+    for idx, (name, role, c1, c2, code) in enumerate(langs):
         col, row = idx % 3, idx // 3
         x = sx + col * (cw + gx)
         y = sy + row * (ch + gy)
-        bar_w = int((cw - 36) * (pct / 100.0))
-        cards.append(f"""  <g transform="translate({x}, {y})">
-    <rect x="0" y="0" width="{cw}" height="{ch}" rx="16" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.3"/>
-    <g transform="translate(18, 18)">{icon_svg(code, primary, glow)}
+        tiles.append(f"""  <g transform="translate({x}, {y})">
+    <rect x="0" y="0" width="{cw}" height="{ch}" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="18" y="0" width="90" height="2.5" rx="1.25" fill="{c1}"/>
+    <g transform="translate(18, 20)">{emblem(code, c1, c2)}
     </g>
-    <text x="78" y="38" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="19" font-weight="700">{esc(name)}</text>
-    <text x="78" y="59" fill="{TEXT_SUB}" font-family="{FONT_BODY}" font-size="12.5">{esc(role)}</text>
-    <rect x="18" y="88" width="{cw - 36}" height="10" rx="5" fill="#0B0F29"/>
-    <rect x="18" y="88" width="{bar_w}" height="10" rx="5" fill="{glow}"/>
-    <text x="{cw - 18}" y="115" text-anchor="end" fill="{TEXT_BODY}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">Core Stack</text>
-    <circle cx="24" cy="111" r="4" fill="{glow}"/>
-    <text x="34" y="115" fill="{TEXT_SUB}" font-family="{FONT_MONO}" font-size="11.5">Active Production</text>
+    <text x="84" y="42" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="20" font-weight="800">{esc(name)}</text>
+    <text x="84" y="65" fill="{MUTED}" font-family="{FONT_BODY}" font-size="13.5">{esc(role)}</text>
   </g>""")
 
-    stack_tags = [
-        ("FastAPI", CYAN), ("ChromaDB", VIOLET_LIGHT), ("Ollama", EMERALD),
-        ("Hugging Face", AMBER), ("Scikit-learn", CYAN), ("Pandas & NumPy", VIOLET_LIGHT),
-        ("Docker", CYAN), ("Kubernetes", VIOLET_LIGHT), ("GitHub Actions", EMERALD),
-        ("Neon PostgreSQL", CYAN), ("SQLite FTS5", AMBER), ("Jira & Render", VIOLET_LIGHT),
-    ]
-    pill_svg = []
-    px, py = 32, 398
-    for label, col in stack_tags:
-        pw = max(92, len(label) * 8.4 + 26)
-        if px + pw > 868:
-            px = 32
-            py += 38
-        pill_svg.append(
-            f'  <rect x="{px}" y="{py}" width="{pw:.0f}" height="28" rx="8" fill="{SURFACE_HI}" stroke="{BORDER}" stroke-width="1.1"/>\n'
-            f'  <circle cx="{px + 13}" cy="{py + 14}" r="3.5" fill="{col}"/>\n'
-            f'  <text x="{px + 24}" y="{py + 18.5}" fill="{TEXT_MAIN}" font-family="{FONT_MONO}" font-size="12" font-weight="600">{esc(label)}</text>'
-        )
-        px += int(pw) + 10
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 492" width="900" height="492" role="img" aria-labelledby="v3-lang-t v3-lang-d">
+  <title id="v3-lang-t">Most Used Languages &amp; Engineering Ecosystem</title>
+  <desc id="v3-lang-d">Sculpted dark glass showcase of Python, C++, JavaScript, SQL, C, R with vector language symbols and AI, Backend, and DevOps stack lanes.</desc>
+  <defs>
+    <linearGradient id="lEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <radialGradient id="lGlow" cx="85%" cy="15%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 492" width="900" height="492" role="img" aria-labelledby="l-title l-desc">
-  <title id="l-title">Languages &amp; Engineering Stack</title>
-  <desc id="l-desc">Visual grid of Saksham Sahu's programming languages with custom language symbols and AI/Backend/DevOps stack.</desc>
+  <rect x="1" y="1" width="898" height="490" rx="26" fill="{VOID}" stroke="url(#lEdge)" stroke-width="1.4"/>
+  <rect x="1" y="1" width="898" height="490" rx="26" fill="url(#lGlow)"/>
 
-  <rect x="1" y="1" width="898" height="490" rx="22" fill="{BG}" stroke="{BORDER}" stroke-width="1.6"/>
-  <text x="32" y="38" fill="{VIOLET_LIGHT}" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" letter-spacing="1.2">PROGRAMMING LANGUAGES &amp; CORE STACK</text>
-  <text x="32" y="68" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="25" font-weight="800">Most Used Languages &amp; Frameworks</text>
+  <text x="39" y="42" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="1.4">LANGUAGE MASTERY &amp; TECH STACK</text>
+  <text x="39" y="74" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="27" font-weight="800">Most Used Languages &amp; Core Tools</text>
 
-{chr(10).join(cards)}
+{chr(10).join(tiles)}
 
-  <text x="32" y="384" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="1">AI, BACKEND &amp; DEVOPS ECOSYSTEM</text>
-{chr(10).join(pill_svg)}
+  <!-- 3-Lane Ecosystem Dock -->
+  <g transform="translate(39, 326)">
+    <rect x="0" y="0" width="822" height="132" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <line x1="274" y1="20" x2="274" y2="112" stroke="{HAIRLINE}" stroke-width="1.1"/>
+    <line x1="548" y1="20" x2="548" y2="112" stroke="{HAIRLINE}" stroke-width="1.1"/>
+
+    <!-- Lane 1 -->
+    <circle cx="26" cy="30" r="4.5" fill="{VIOLET_SOFT}"/>
+    <text x="38" y="34.5" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="12" font-weight="700">AI, AGENTS &amp; CORE CS</text>
+    <text x="22" y="64" fill="{WHITE}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Agentic AI · RAG · LLMs · NLP</text>
+    <text x="22" y="88" fill="{BODY}" font-family="{FONT_BODY}" font-size="13">ChromaDB · Ollama · Hugging Face</text>
+    <text x="22" y="110" fill="{MUTED}" font-family="{FONT_BODY}" font-size="12.5">ML · DL · DSA · DBMS · GPU Basics</text>
+
+    <!-- Lane 2 -->
+    <circle cx="300" cy="30" r="4.5" fill="{CYAN}"/>
+    <text x="312" y="34.5" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="700">BACKEND &amp; DATA</text>
+    <text x="296" y="64" fill="{WHITE}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">FastAPI · REST APIs</text>
+    <text x="296" y="88" fill="{BODY}" font-family="{FONT_BODY}" font-size="13">PostgreSQL (Neon) · SQLite FTS5</text>
+    <text x="296" y="110" fill="{MUTED}" font-family="{FONT_BODY}" font-size="12.5">Scikit-learn · Pandas · NumPy</text>
+
+    <!-- Lane 3 -->
+    <circle cx="574" cy="30" r="4.5" fill="{EMERALD}"/>
+    <text x="586" y="34.5" fill="{EMERALD}" font-family="{FONT_MONO}" font-size="12" font-weight="700">CLOUD &amp; DEVOPS</text>
+    <text x="570" y="64" fill="{WHITE}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">Docker · Kubernetes (Basic)</text>
+    <text x="570" y="88" fill="{BODY}" font-family="{FONT_BODY}" font-size="13">GitHub Actions CI · Render · Git</text>
+    <text x="570" y="110" fill="{MUTED}" font-family="{FONT_BODY}" font-size="12.5">Jira · DNS · HTTPS/TLS</text>
+  </g>
 </svg>
 """
 
 
 def render_architecture() -> str:
-    """900x430 Two-row spacious SupportPilot Multi-Agent RAG Architecture."""
+    """900x436 Linear/Stripe-inspired glowing schematic for SupportPilot."""
     row1 = [
-        ("01", "Ingest & Classify", "FastAPI + Scikit-learn", "Ticket classification & priority triage", VIOLET_LIGHT),
-        ("02", "RAG Retrieval", "ChromaDB + Ollama", "Knowledge-base semantic troubleshooting", CYAN),
-        ("03", "Multi-Agent Core", "Diagnosis Router", "Root-cause diagnosis & drafting", VIOLET),
+        ("01", "Ingest & Classify", "FastAPI + Scikit-learn", "Priority prediction & auto-triage", VIOLET_SOFT),
+        ("02", "RAG Retrieval", "ChromaDB + Ollama", "Semantic knowledge lookup", CYAN),
+        ("03", "Multi-Agent Core", "Diagnosis Router", "Root-cause reasoning & draft", MAGENTA),
     ]
     row2 = [
-        ("04", "Validation Guardrails", "Verification & Escalation", "Validates responses & escalates uncertain tickets", AMBER),
-        ("05", "Action Dispatch", "Jira + Email Automation", "End-to-end ticket sync & customer notifications", EMERALD),
+        ("04", "Validation Guardrails", "Verification & Escalation", "Checks grounding & escalates edge cases", AMBER),
+        ("05", "Action Dispatch", "Jira + Automated Email", "End-to-end ticket lifecycle sync", EMERALD),
     ]
 
     nodes = []
-    # Row 1: 3 wide cards (256px each)
-    for i, (num, title, tech, desc, accent) in enumerate(row1):
-        x = 32 + i * 290
-        y = 94
-        nodes.append(f"""  <g transform="translate({x}, {y})">
-    <rect x="0" y="0" width="256" height="128" rx="16" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.4"/>
-    <rect x="0" y="0" width="256" height="4" rx="2" fill="{accent}"/>
-    <circle cx="20" cy="26" r="5" fill="{accent}" class="pulse"/>
-    <text x="34" y="31" fill="{accent}" font-family="{FONT_MONO}" font-size="12" font-weight="700">STAGE {num}</text>
-    <text x="18" y="58" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="17" font-weight="700">{esc(title)}</text>
-    <rect x="18" y="69" width="220" height="25" rx="7" fill="{SURFACE_HI}" stroke="{BORDER}" stroke-width="1"/>
-    <text x="28" y="86" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="600">{esc(tech)}</text>
-    <text x="18" y="114" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="12.2">{esc(desc)}</text>
+    for i, (num, title, tech, desc, col) in enumerate(row1):
+        x = 39 + i * 282
+        nodes.append(f"""  <g transform="translate({x}, 102)">
+    <rect x="0" y="0" width="258" height="128" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="20" y="0" width="76" height="3" rx="1.5" fill="{col}"/>
+    <circle cx="22" cy="26" r="4.5" fill="{col}" class="pulse"/>
+    <text x="36" y="30.5" fill="{col}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">STEP {num}</text>
+    <text x="18" y="58" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="17.5" font-weight="800">{esc(title)}</text>
+    <text x="18" y="82" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="600">{esc(tech)}</text>
+    <text x="18" y="108" fill="{BODY}" font-family="{FONT_BODY}" font-size="13">{esc(desc)}</text>
   </g>""")
 
-    # Row 2: 2 extra-wide cards (396px each)
-    for i, (num, title, tech, desc, accent) in enumerate(row2):
-        x = 32 + i * 440
-        y = 256
-        nodes.append(f"""  <g transform="translate({x}, {y})">
-    <rect x="0" y="0" width="396" height="128" rx="16" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.4"/>
-    <rect x="0" y="0" width="396" height="4" rx="2" fill="{accent}"/>
-    <circle cx="20" cy="26" r="5" fill="{accent}" class="pulse"/>
-    <text x="34" y="31" fill="{accent}" font-family="{FONT_MONO}" font-size="12" font-weight="700">STAGE {num}</text>
-    <text x="18" y="58" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="17.5" font-weight="700">{esc(title)}</text>
-    <rect x="18" y="69" width="360" height="25" rx="7" fill="{SURFACE_HI}" stroke="{BORDER}" stroke-width="1"/>
-    <text x="28" y="86" fill="{VIOLET_LIGHT}" font-family="{FONT_MONO}" font-size="12" font-weight="600">{esc(tech)}</text>
-    <text x="18" y="114" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="13">{esc(desc)}</text>
+    for i, (num, title, tech, desc, col) in enumerate(row2):
+        x = 39 + i * 428
+        nodes.append(f"""  <g transform="translate({x}, 270)">
+    <rect x="0" y="0" width="394" height="126" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="20" y="0" width="96" height="3" rx="1.5" fill="{col}"/>
+    <circle cx="22" cy="26" r="4.5" fill="{col}" class="pulse"/>
+    <text x="36" y="30.5" fill="{col}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">STEP {num}</text>
+    <text x="18" y="58" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="18" font-weight="800">{esc(title)}</text>
+    <text x="18" y="82" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="12.5" font-weight="600">{esc(tech)}</text>
+    <text x="18" y="108" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">{esc(desc)}</text>
   </g>""")
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 416" width="900" height="416" role="img" aria-labelledby="a-title a-desc">
-  <title id="a-title">SupportPilot Multi-Agent RAG Architecture</title>
-  <desc id="a-desc">Spacious 5-stage animated multi-agent architecture for SupportPilot at Infosys Springboard.</desc>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 432" width="900" height="432" role="img" aria-labelledby="v3-arch-t v3-arch-d">
+  <title id="v3-arch-t">SupportPilot Multi-Agent RAG Architecture</title>
+  <desc id="v3-arch-d">Glowing animated 5-stage system blueprint for SupportPilot at Infosys Springboard.</desc>
   <defs>
+    <linearGradient id="aEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <radialGradient id="aGlow" cx="15%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
     <style>
-      .flow {{ stroke-dasharray: 8 6; animation: dashFlow 1.3s linear infinite; }}
-      .pulse {{ animation: pAnim 2.2s ease-in-out infinite; }}
-      @keyframes dashFlow {{ from {{ stroke-dashoffset: 28; }} to {{ stroke-dashoffset: 0; }} }}
-      @keyframes pAnim {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
+      .flow {{ stroke-dasharray: 7 6; animation: dFlow 1.2s linear infinite; }}
+      .pulse {{ animation: pA 2.2s ease-in-out infinite; }}
+      @keyframes dFlow {{ from {{ stroke-dashoffset: 26; }} to {{ stroke-dashoffset: 0; }} }}
+      @keyframes pA {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
       @media (prefers-reduced-motion: reduce) {{ .flow, .pulse {{ animation: none; }} }}
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="414" rx="22" fill="{BG}" stroke="{BORDER}" stroke-width="1.6"/>
-  <text x="32" y="38" fill="{VIOLET_LIGHT}" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" letter-spacing="1.2">LIVE SYSTEM BLUEPRINT · INFOSYS SPRINGBOARD (ONGOING)</text>
-  <text x="32" y="68" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="25" font-weight="800">SupportPilot Multi-Agent RAG Pipeline</text>
+  <rect x="1" y="1" width="898" height="430" rx="26" fill="{VOID}" stroke="url(#aEdge)" stroke-width="1.4"/>
+  <rect x="1" y="1" width="898" height="430" rx="26" fill="url(#aGlow)"/>
 
-  <!-- Animated Row 1 Connectors -->
-  <line x1="288" y1="158" x2="316" y2="158" stroke="{VIOLET_LIGHT}" stroke-width="2.6" class="flow"/>
-  <polygon points="315,152 323,158 315,164" fill="{VIOLET_LIGHT}"/>
-  <line x1="578" y1="158" x2="606" y2="158" stroke="{CYAN}" stroke-width="2.6" class="flow"/>
-  <polygon points="605,152 613,158 605,164" fill="{CYAN}"/>
+  <text x="39" y="42" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="1.4">SYSTEM ARCHITECTURE · INFOSYS SPRINGBOARD (ONGOING)</text>
+  <text x="39" y="74" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="27" font-weight="800">SupportPilot Multi-Agent RAG Pipeline</text>
 
-  <!-- Animated Connector from Row 1 to Row 2 -->
-  <path d="M 740 222 L 740 239 L 230 239 L 230 250" fill="none" stroke="{AMBER}" stroke-width="2.4" class="flow"/>
-  <polygon points="224,248 230,256 236,248" fill="{AMBER}"/>
+  <!-- Animated Flow Connectors -->
+  <line x1="297" y1="166" x2="314" y2="166" stroke="{VIOLET_SOFT}" stroke-width="2.4" class="flow"/>
+  <polygon points="313,161 321,166 313,171" fill="{VIOLET_SOFT}"/>
+  <line x1="579" y1="166" x2="596" y2="166" stroke="{CYAN}" stroke-width="2.4" class="flow"/>
+  <polygon points="595,161 603,166 595,171" fill="{CYAN}"/>
 
-  <!-- Animated Row 2 Connector -->
-  <line x1="428" y1="320" x2="466" y2="320" stroke="{EMERALD}" stroke-width="2.6" class="flow"/>
-  <polygon points="464,314 472,320 464,326" fill="{EMERALD}"/>
+  <path d="M 732 230 L 732 249 L 236 249 L 236 263" fill="none" stroke="{AMBER}" stroke-width="2.2" class="flow"/>
+  <polygon points="231,261 236,269 241,261" fill="{AMBER}"/>
+
+  <line x1="433" y1="333" x2="460" y2="333" stroke="{EMERALD}" stroke-width="2.4" class="flow"/>
+  <polygon points="459,328 467,333 459,338" fill="{EMERALD}"/>
 
 {chr(10).join(nodes)}
 </svg>
@@ -316,186 +361,193 @@ def render_architecture() -> str:
 
 
 def render_projects() -> str:
-    """900x570 Spacious 2x2 Bento Grid of Projects with large readable text."""
-    cards = [
-        (
-            "PRODUCTION · OPEN SOURCE", "riseahead333.in", "RiseAhead Platform", CYAN,
-            [
-                "4-language online compiler (Python 3, JS, C++17, Java)",
-                "9,881+ chapter-indexed questions on Neon PostgreSQL",
-                "FastAPI, Docker, Render, HTTPS/TLS & GitHub Actions CI",
-                "Leaderboard scoring & Brevo email OTP verification",
-            ],
-            ["FastAPI", "Docker", "PostgreSQL", "CI/CD"],
-        ),
-        (
-            "INFOSYS SPRINGBOARD · ONGOING", "Multi-Agent RAG", "SupportPilot Agent", VIOLET_LIGHT,
-            [
-                "Ticket classification & priority triage engine",
-                "ChromaDB + Ollama RAG knowledge troubleshooting",
-                "Multi-agent diagnosis, validation & escalation flows",
-                "Automated Jira sync & customer email workflows",
-            ],
-            ["Python", "FastAPI", "ChromaDB", "Ollama"],
-        ),
-        (
-            "NLP PROTOTYPE", "Localized AI", "Multilingual Disease Prediction", EMERALD,
-            [
-                "Multilingual NLP diagnostic prototype in Python",
-                "Processes diverse regional & linguistic symptom inputs",
-                "Designed for accessible early-stage triage guidance",
-            ],
-            ["Python", "NLP", "Multilingual"],
-        ),
-        (
-            "LLMS & DATA ANALYTICS", "Hugging Face · Pandas", "AI Chatbot & Solar Analytics", AMBER,
-            [
-                "Real-time Hugging Face LLM interactive chatbot",
-                "Evaluated prompt consistency across varied inputs",
-                "Solar plant & weather pipeline for efficiency trends",
-            ],
-            ["Hugging Face", "LLMs", "Pandas"],
-        ),
-    ]
+    """900x670 Asymmetric Editorial Bento Showcase — 1 Hero Spotlight + 4 Dedicated Cards."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" width="900" height="668" role="img" aria-labelledby="v3-proj-t v3-proj-d">
+  <title id="v3-proj-t">Featured Engineering Projects — Asymmetric Bento Showcase</title>
+  <desc id="v3-proj-d">Editorial Bento grid featuring RiseAhead Platform spotlight, SupportPilot, Multilingual Disease Prediction, AI Chatbot, and Solar Analytics.</desc>
+  <defs>
+    <linearGradient id="pEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="spotBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141A42"/>
+      <stop offset="100%" stop-color="#0B112B"/>
+    </linearGradient>
+  </defs>
 
-    cw, ch, gx, gy, sx, sy = 408, 218, 20, 20, 32, 92
-    blocks = []
-    for idx, (badge, sub, title, accent, bullets, tags) in enumerate(cards):
-        col, row = idx % 2, idx // 2
-        x = sx + col * (cw + gx)
-        y = sy + row * (ch + gy)
+  <rect x="1" y="1" width="898" height="666" rx="26" fill="{VOID}" stroke="url(#pEdge)" stroke-width="1.4"/>
+  <text x="39" y="42" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="1.4">FEATURED WORK · PRODUCTION &amp; APPLIED AI</text>
+  <text x="39" y="74" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="27" font-weight="800">Selected Engineering Projects</text>
 
-        b_svg = []
-        for bi, b in enumerate(bullets):
-            by = 88 + bi * 22
-            b_svg.append(
-                f'    <circle cx="22" cy="{by - 4}" r="3" fill="{accent}"/>\n'
-                f'    <text x="34" y="{by}" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="13">{esc(b)}</text>'
-            )
+  <!-- ROW 1: FULL-WIDTH HERO SPOTLIGHT — RISEAHEAD -->
+  <g transform="translate(39, 98)">
+    <rect x="0" y="0" width="822" height="184" rx="20" fill="url(#spotBg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="24" y="0" width="140" height="3.5" rx="1.75" fill="{CYAN}"/>
 
-        t_svg, tx = [], 18
-        for tag in tags:
-            pw = max(68, len(tag) * 8.2 + 20)
-            t_svg.append(
-                f'    <rect x="{tx}" y="178" width="{pw:.0f}" height="26" rx="7" fill="{SURFACE_HI}" stroke="{BORDER}" stroke-width="1"/>\n'
-                f'    <text x="{tx + pw / 2:.1f}" y="195.5" text-anchor="middle" fill="{TEXT_MAIN}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600">{esc(tag)}</text>'
-            )
-            tx += int(pw) + 8
+    <text x="24" y="30" fill="{CYAN}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="0.9">FLAGSHIP PLATFORM · OPEN SOURCE · LIVE</text>
+    <text x="24" y="62" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="24" font-weight="800">RiseAhead Platform</text>
+    <text x="24" y="88" fill="{BODY}" font-family="{FONT_BODY}" font-size="14">Deployed on a custom .IN domain (riseahead333.in) with FastAPI, Docker,</text>
+    <text x="24" y="109" fill="{BODY}" font-family="{FONT_BODY}" font-size="14">Render, DNS records, HTTPS/TLS, and automated GitHub Actions CI.</text>
 
-        blocks.append(f"""  <g transform="translate({x}, {y})">
-    <rect x="0" y="0" width="{cw}" height="{ch}" rx="16" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.4"/>
-    <rect x="0" y="0" width="{cw}" height="4" rx="2" fill="{accent}"/>
-    <text x="18" y="28" fill="{accent}" font-family="{FONT_MONO}" font-size="11" font-weight="700">{esc(badge)}</text>
-    <text x="{cw - 18}" y="28" text-anchor="end" fill="{TEXT_SUB}" font-family="{FONT_MONO}" font-size="11">{esc(sub)}</text>
-    <text x="18" y="58" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="19.5" font-weight="800">{esc(title)}</text>
-{chr(10).join(b_svg)}
-{chr(10).join(t_svg)}
-  </g>""")
+    <!-- Tags -->
+    <rect x="24" y="136" width="84" height="28" rx="8" fill="#0B1029" stroke="{HAIRLINE}" stroke-width="1"/>
+    <text x="66" y="154.5" text-anchor="middle" fill="{WHITE}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600">FastAPI</text>
+    <rect x="116" y="136" width="76" height="28" rx="8" fill="#0B1029" stroke="{HAIRLINE}" stroke-width="1"/>
+    <text x="154" y="154.5" text-anchor="middle" fill="{WHITE}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600">Docker</text>
+    <rect x="200" y="136" width="136" height="28" rx="8" fill="#0B1029" stroke="{HAIRLINE}" stroke-width="1"/>
+    <text x="268" y="154.5" text-anchor="middle" fill="{WHITE}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600">Neon PostgreSQL</text>
+    <rect x="344" y="136" width="96" height="28" rx="8" fill="#0B1029" stroke="{HAIRLINE}" stroke-width="1"/>
+    <text x="392" y="154.5" text-anchor="middle" fill="{WHITE}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600">Brevo OTP</text>
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" role="img" aria-labelledby="p-title p-desc">
-  <title id="p-title">Selected Engineering &amp; AI Projects</title>
-  <desc id="p-desc">High-contrast Cyfonii Bento grid of RiseAhead, SupportPilot, Multilingual Disease Prediction, AI Chatbot, and Solar Analytics.</desc>
+    <!-- Right Mini-Terminal Spec Panel -->
+    <g transform="translate(526, 22)">
+      <rect x="0" y="0" width="274" height="140" rx="14" fill="#06091B" stroke="{HAIRLINE}" stroke-width="1.2"/>
+      <circle cx="18" cy="18" r="4" fill="#EF4444"/>
+      <circle cx="31" cy="18" r="4" fill="#F59E0B"/>
+      <circle cx="44" cy="18" r="4" fill="#10B981"/>
+      <text x="62" y="22" fill="{MUTED}" font-family="{FONT_MONO}" font-size="10.5">riseahead333.in</text>
+      <text x="16" y="52" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="700">▸ 4-Language Compiler</text>
+      <text x="26" y="72" fill="{BODY}" font-family="{FONT_MONO}" font-size="11.5">Python 3 · JS · C++17 · Java</text>
+      <text x="16" y="100" fill="{EMERALD}" font-family="{FONT_MONO}" font-size="12" font-weight="700">▸ 9,881+ Chapter Questions</text>
+      <text x="26" y="120" fill="{BODY}" font-family="{FONT_MONO}" font-size="11.5">Leaderboard + OTP Auth</text>
+    </g>
+  </g>
 
-  <rect x="1" y="1" width="898" height="570" rx="22" fill="{BG}" stroke="{BORDER}" stroke-width="1.6"/>
-  <text x="32" y="38" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" letter-spacing="1.2">SHIPPED PLATFORMS &amp; RESEARCH PROTOTYPES</text>
-  <text x="32" y="68" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="25" font-weight="800">Selected Engineering Work</text>
+  <!-- ROW 2: ASYMMETRIC SPLIT (58% SupportPilot / 42% Multilingual Disease Prediction) -->
+  <g transform="translate(39, 300)">
+    <rect x="0" y="0" width="474" height="176" rx="20" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="22" y="0" width="110" height="3.5" rx="1.75" fill="{VIOLET_SOFT}"/>
+    <text x="22" y="30" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">INFOSYS SPRINGBOARD · ONGOING</text>
+    <text x="22" y="60" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="21" font-weight="800">SupportPilot Agent</text>
+    <text x="22" y="86" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">AI customer support &amp; ticket resolution platform using</text>
+    <text x="22" y="106" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">FastAPI, ML classification, ChromaDB + Ollama RAG,</text>
+    <text x="22" y="126" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">Jira integration, and automated email communication.</text>
+    <text x="22" y="156" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="600">Python · FastAPI · ChromaDB · Ollama · Jira</text>
+  </g>
 
-{chr(10).join(blocks)}
+  <g transform="translate(531, 300)">
+    <rect x="0" y="0" width="330" height="176" rx="20" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="22" y="0" width="90" height="3.5" rx="1.75" fill="{EMERALD}"/>
+    <text x="22" y="30" fill="{EMERALD}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">NLP PROTOTYPE</text>
+    <text x="22" y="60" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="20" font-weight="800">Multilingual Disease</text>
+    <text x="22" y="84" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="20" font-weight="800">Prediction System</text>
+    <text x="22" y="112" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">Multilingual NLP diagnostic prototype</text>
+    <text x="22" y="131" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">improving localized accessibility.</text>
+    <text x="22" y="158" fill="{EMERALD}" font-family="{FONT_MONO}" font-size="12" font-weight="600">Python · NLP · Multilingual</text>
+  </g>
+
+  <!-- ROW 3: 50/50 SPLIT (AI-Powered Chatbot / Solar Power Plant Data Analysis) -->
+  <g transform="translate(39, 494)">
+    <rect x="0" y="0" width="402" height="142" rx="20" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="22" y="0" width="90" height="3.5" rx="1.75" fill="{MAGENTA}"/>
+    <text x="22" y="28" fill="{MAGENTA}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">LLMS · INFERENCE EVALUATION</text>
+    <text x="22" y="56" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="20" font-weight="800">AI-Powered Chatbot</text>
+    <text x="22" y="82" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">Interactive real-time chatbot on Hugging Face APIs</text>
+    <text x="22" y="102" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">with output consistency eval across varied prompts.</text>
+    <text x="22" y="126" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600">Hugging Face APIs · LLMs · Python</text>
+  </g>
+
+  <g transform="translate(459, 494)">
+    <rect x="0" y="0" width="402" height="142" rx="20" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="22" y="0" width="90" height="3.5" rx="1.75" fill="{AMBER}"/>
+    <text x="22" y="28" fill="{AMBER}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">DATA PIPELINE · ANALYTICS</text>
+    <text x="22" y="56" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="20" font-weight="800">Solar Power Plant Analysis</text>
+    <text x="22" y="82" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">Python data pipeline analyzing solar generation</text>
+    <text x="22" y="102" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">and weather datasets for efficiency &amp; trends.</text>
+    <text x="22" y="126" fill="{AMBER}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600">Python · Pandas · Data Visualization</text>
+  </g>
 </svg>
 """
 
 
-def render_roadmap() -> str:
-    """900x430 Experience, Leadership & Certifications (zero CGPA, zero school)."""
-    cards = [
-        (
-            "ONGOING · AI, ML & AGENTIC AI", "Infosys Springboard", "AI Intern — SupportPilot", VIOLET_LIGHT,
-            [
-                "Building AI customer support platform in Python & FastAPI",
-                "Multi-agent RAG (ChromaDB + Ollama), Jira & email ops",
-            ],
-        ),
-        (
-            "NOV 2025 – JAN 2026", "SmaranAI.in", "Junior Agentic AI Developer", CYAN,
-            [
-                "Developed applied Agentic AI workflows & LLM pipelines",
-                "Collaborated on context-aware reasoning systems",
-            ],
-        ),
-        (
-            "2023 – PRESENT · MITS GWALIOR", "Education & Campus Leadership", "B.Tech Mathematics & Computing", EMERALD,
-            [
-                "Startup Cell, MITS — Executive (2024 – Present)",
-                "Soft Civil Club, MITS — Technical Lead (2024 – Present)",
-            ],
-        ),
-        (
-            "VERIFIED CREDENTIALS", "Technical Certifications", "AI, LLMs & GPU Computing", AMBER,
-            [
-                "5-Day Generative AI Intensive · Applied Accelerated AI",
-                "Intro to Large Language Models · GPU Architectures",
-            ],
-        ),
-    ]
+def render_journey() -> str:
+    """900x404 Editorial Experience Timeline + Leadership & Certifications (zero CGPA/school)."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 404" width="900" height="404" role="img" aria-labelledby="v3-j-t v3-j-d">
+  <title id="v3-j-t">Experience, Leadership &amp; Certifications</title>
+  <desc id="v3-j-d">Editorial timeline of Infosys Springboard, SmaranAI.in, MITS Gwalior leadership, and AI certifications.</desc>
+  <defs>
+    <linearGradient id="jEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="{VIOLET_SOFT}"/>
+      <stop offset="100%" stop-color="{CYAN}"/>
+    </linearGradient>
+  </defs>
 
-    cw, ch, gx, gy, sx, sy = 408, 148, 20, 20, 32, 92
-    blocks = []
-    for idx, (date, title, sub, accent, lines) in enumerate(cards):
-        col, row = idx % 2, idx // 2
-        x = sx + col * (cw + gx)
-        y = sy + row * (ch + gy)
-        l_svg = []
-        for li, line in enumerate(lines):
-            ly = 104 + li * 22
-            l_svg.append(
-                f'    <circle cx="22" cy="{ly - 4}" r="3" fill="{accent}"/>\n'
-                f'    <text x="34" y="{ly}" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="13">{esc(line)}</text>'
-            )
-        blocks.append(f"""  <g transform="translate({x}, {y})">
-    <rect x="0" y="0" width="{cw}" height="{ch}" rx="16" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.4"/>
-    <rect x="0" y="0" width="{cw}" height="4" rx="2" fill="{accent}"/>
-    <text x="18" y="28" fill="{accent}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">{esc(date)}</text>
-    <text x="18" y="56" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="19" font-weight="800">{esc(title)}</text>
-    <text x="18" y="78" fill="{VIOLET_LIGHT}" font-family="{FONT_BODY}" font-size="13.5" font-weight="600">{esc(sub)}</text>
-{chr(10).join(l_svg)}
-  </g>""")
+  <rect x="1" y="1" width="898" height="402" rx="26" fill="{VOID}" stroke="url(#jEdge)" stroke-width="1.4"/>
+  <text x="39" y="42" fill="{CYAN}" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="1.4">EXPERIENCE · LEADERSHIP · CERTIFICATIONS</text>
+  <text x="39" y="74" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="27" font-weight="800">Engineering Journey</text>
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 434" width="900" height="434" role="img" aria-labelledby="r-title r-desc">
-  <title id="r-title">Experience, Leadership &amp; Certifications</title>
-  <desc id="r-desc">Cyfonii high-contrast roadmap of Infosys Springboard, SmaranAI.in, MITS Gwalior leadership, and certifications.</desc>
+  <!-- Left Vertical Luminous Timeline (Experience) -->
+  <line x1="56" y1="118" x2="56" y2="338" stroke="url(#railGrad)" stroke-width="2.5" opacity="0.8"/>
 
-  <rect x="1" y="1" width="898" height="432" rx="22" fill="{BG}" stroke="{BORDER}" stroke-width="1.6"/>
-  <text x="32" y="38" fill="{VIOLET_LIGHT}" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" letter-spacing="1.2">EXPERIENCE · LEADERSHIP · CREDENTIALS</text>
-  <text x="32" y="68" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="25" font-weight="800">Engineering Journey</text>
+  <!-- Node 1: Infosys -->
+  <circle cx="56" cy="126" r="7" fill="{VIOLET_SOFT}" stroke="{VOID}" stroke-width="3"/>
+  <g transform="translate(80, 100)">
+    <rect x="0" y="0" width="388" height="126" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <text x="20" y="28" fill="{VIOLET_SOFT}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">ONGOING · AI, ML &amp; AGENTIC AI</text>
+    <text x="20" y="54" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="18.5" font-weight="800">Infosys Springboard — AI Intern</text>
+    <text x="20" y="80" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">Developing SupportPilot in Python &amp; FastAPI</text>
+    <text x="20" y="102" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">with ChromaDB + Ollama RAG, Jira &amp; email ops.</text>
+  </g>
 
-{chr(10).join(blocks)}
+  <!-- Node 2: SmaranAI -->
+  <circle cx="56" cy="272" r="7" fill="{CYAN}" stroke="{VOID}" stroke-width="3"/>
+  <g transform="translate(80, 244)">
+    <rect x="0" y="0" width="388" height="124" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <text x="20" y="28" fill="{CYAN}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">NOV 2025 – JAN 2026</text>
+    <text x="20" y="54" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="18.5" font-weight="800">SmaranAI.in — Agentic AI Dev</text>
+    <text x="20" y="80" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">Built applied Agentic AI workflows and LLM</text>
+    <text x="20" y="102" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">integration pipelines in a collaborative team.</text>
+  </g>
+
+  <!-- Right Panel: Leadership & Certifications -->
+  <g transform="translate(490, 100)">
+    <rect x="0" y="0" width="371" height="126" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="{EMERALD}"/>
+    <text x="20" y="28" fill="{EMERALD}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">MITS GWALIOR · 2023 – PRESENT</text>
+    <text x="20" y="54" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="18.5" font-weight="800">Degree &amp; Campus Leadership</text>
+    <text x="20" y="80" fill="{BODY}" font-family="{FONT_BODY}" font-size="13.5">B.Tech, Mathematics &amp; Computing</text>
+    <text x="20" y="102" fill="{MUTED}" font-family="{FONT_BODY}" font-size="13">Startup Cell (Exec) · Soft Civil (Tech Lead)</text>
+  </g>
+
+  <g transform="translate(490, 244)">
+    <rect x="0" y="0" width="371" height="124" rx="18" fill="{CARD}" stroke="{HAIRLINE}" stroke-width="1.2"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="{AMBER}"/>
+    <text x="20" y="28" fill="{AMBER}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700">VERIFIED CREDENTIALS</text>
+    <text x="20" y="54" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="18.5" font-weight="800">Certifications</text>
+    <text x="20" y="80" fill="{BODY}" font-family="{FONT_BODY}" font-size="13">▸ 5-Day Generative AI · Accelerated AI</text>
+    <text x="20" y="102" fill="{BODY}" font-family="{FONT_BODY}" font-size="13">▸ Intro to LLMs · GPU Architectures</text>
+  </g>
 </svg>
 """
 
 
 def render_footer() -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-labelledby="f-title f-desc">
-  <title id="f-title">Build, Experiment, Evaluate, Contribute, Repeat</title>
-  <desc id="f-desc">Cyfonii animated neon signal wave footer.</desc>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 134" width="900" height="134" role="img" aria-labelledby="v3-f-t v3-f-d">
+  <title id="v3-f-t">Build, Experiment, Evaluate, Contribute</title>
+  <desc id="v3-f-d">Aurora wave signature footer for Saksham Sahu.</desc>
   <defs>
-    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="{VIOLET}" stop-opacity="0.35"/>
-      <stop offset="35%" stop-color="{VIOLET_LIGHT}" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="{CYAN}" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="{VIOLET}" stop-opacity="0.35"/>
+    <linearGradient id="fEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.6"/>
     </linearGradient>
     <style>
-      .wave {{ stroke-dasharray: 14 8; animation: wSlide 10s linear infinite; }}
-      @keyframes wSlide {{ from {{ stroke-dashoffset: 220; }} to {{ stroke-dashoffset: 0; }} }}
+      .wave {{ stroke-dasharray: 16 8; animation: wMove 9s linear infinite; }}
+      @keyframes wMove {{ from {{ stroke-dashoffset: 240; }} to {{ stroke-dashoffset: 0; }} }}
       @media (prefers-reduced-motion: reduce) {{ .wave {{ animation: none; }} }}
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="130" rx="18" fill="{BG}" stroke="{BORDER}" stroke-width="1.6"/>
-  <text x="450" y="42" text-anchor="middle" fill="{TEXT_MAIN}" font-family="{FONT_DISPLAY}" font-size="15.5" font-weight="800" letter-spacing="1.8">BUILD  →  EXPERIMENT  →  EVALUATE  →  CONTRIBUTE  →  REPEAT</text>
-  <text x="450" y="68" text-anchor="middle" fill="{TEXT_BODY}" font-family="{FONT_BODY}" font-size="13.5">Indore, Madhya Pradesh, India · sahusaksham333@gmail.com · riseahead333.in</text>
-  <path d="M 32 102 Q 160 84 288 102 T 544 102 T 800 102 L 868 102" fill="none" stroke="url(#fWave)" stroke-width="2.8" class="wave"/>
-  <path d="M 32 110 Q 160 94 288 110 T 544 110 T 800 110 L 868 110" fill="none" stroke="{BORDER}" stroke-width="1.2" opacity="0.7"/>
+  <rect x="1" y="1" width="898" height="132" rx="22" fill="{VOID}" stroke="{HAIRLINE}" stroke-width="1.3"/>
+  <text x="450" y="44" text-anchor="middle" fill="{WHITE}" font-family="{FONT_DISPLAY}" font-size="16" font-weight="800" letter-spacing="2.4">BUILD  ·  EXPERIMENT  ·  EVALUATE  ·  CONTRIBUTE</text>
+  <text x="450" y="70" text-anchor="middle" fill="{MUTED}" font-family="{FONT_BODY}" font-size="13.5">Indore, Madhya Pradesh, India  ·  sahusaksham333@gmail.com  ·  riseahead333.in</text>
+  <path d="M 36 104 Q 165 86 294 104 T 552 104 T 810 104 L 864 104" fill="none" stroke="url(#fEdge)" stroke-width="2.6" class="wave"/>
+  <path d="M 36 112 Q 165 96 294 112 T 552 112 T 810 112 L 864 112" fill="none" stroke="{HAIRLINE}" stroke-width="1.1"/>
 </svg>
 """
 
@@ -508,7 +560,7 @@ def generate_all(root: Path = ROOT) -> list[Path]:
         "cyfonii-languages.svg": render_languages(),
         "cyfonii-architecture.svg": render_architecture(),
         "cyfonii-projects.svg": render_projects(),
-        "cyfonii-roadmap.svg": render_roadmap(),
+        "cyfonii-roadmap.svg": render_journey(),
         "cyfonii-footer.svg": render_footer(),
     }
     written = []

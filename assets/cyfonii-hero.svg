@@ -1,88 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="h-title h-desc">
-  <title id="h-title">Saksham Sahu — Software, AI/ML &amp; Full-Stack Developer</title>
-  <desc id="h-desc">Cyfonii cosmic glass GitHub profile hero banner for Saksham Sahu at MITS Gwalior.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 456" width="900" height="456" role="img" aria-labelledby="v3-hero-t v3-hero-d">
+  <title id="v3-hero-t">Saksham Sahu — Software, AI/ML &amp; Full-Stack Developer</title>
+  <desc id="v3-hero-d">Editorial aurora glass GitHub profile hero banner for Saksham Sahu, B.Tech Mathematics and Computing at MITS Gwalior.</desc>
   <defs>
-    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090B1A"/>
-      <stop offset="55%" stop-color="#11163A"/>
-      <stop offset="100%" stop-color="#090B1A"/>
+    <linearGradient id="bgVoid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050714"/>
+      <stop offset="50%" stop-color="#0A0E29"/>
+      <stop offset="100%" stop-color="#050714"/>
     </linearGradient>
-    <linearGradient id="hAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="55%" stop-color="#D8B4FE"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+    <radialGradient id="auroraA" cx="12%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraB" cx="84%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraC" cx="55%" cy="98%" r="45%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.48"/>
+      <stop offset="40%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
     </linearGradient>
-    <radialGradient id="hOrb1" cx="14%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="hOrb2" cx="84%" cy="46%" r="45%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="hDots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#D8B4FE" opacity="0.16"/>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="prismFaceA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="prismFaceB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="prismTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.65"/>
+    </linearGradient>
+    <pattern id="fineGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#C4B5FD" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
     <style>
-      .pulse { animation: pAnim 2.2s ease-in-out infinite; }
-      .spin1 { transform-origin: 736px 168px; animation: spinA 20s linear infinite; }
-      .spin2 { transform-origin: 736px 168px; animation: spinB 15s linear infinite; }
-      @keyframes pAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-      @keyframes spinA { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      @keyframes spinB { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-      @media (prefers-reduced-motion: reduce) { .pulse, .spin1, .spin2 { animation: none; } }
+      .pulse { animation: pGlow 2.4s ease-in-out infinite; }
+      .orbit1 { transform-origin: 734px 170px; animation: rotA 22s linear infinite; }
+      .orbit2 { transform-origin: 734px 170px; animation: rotB 16s linear infinite; }
+      .float { animation: flt 5s ease-in-out infinite; }
+      @keyframes pGlow { 0%, 100% { opacity: 1; } 50% { opacity: 0.38; } }
+      @keyframes rotA { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes rotB { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes flt { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @media (prefers-reduced-motion: reduce) { .pulse, .orbit1, .orbit2, .float { animation: none; } }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hBg)" stroke="#353D7A" stroke-width="1.6"/>
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hDots)"/>
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hOrb1)"/>
-  <rect x="1" y="1" width="898" height="428" rx="22" fill="url(#hOrb2)"/>
-  <rect x="24" y="1" width="852" height="4" rx="2" fill="url(#hAccent)"/>
+  <!-- Canvas & Aurora Mesh -->
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#bgVoid)" stroke="url(#glassEdge)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#fineGrid)"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#auroraA)"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#auroraB)"/>
+  <rect x="1" y="1" width="898" height="454" rx="26" fill="url(#auroraC)"/>
 
-  <!-- Status Pill -->
-  <g transform="translate(36, 34)">
-    <rect x="0" y="0" width="440" height="34" rx="17" fill="#131736" stroke="#7C4DFF" stroke-width="1.2"/>
-    <circle cx="20" cy="17" r="5.5" fill="#34D399" class="pulse"/>
-    <text x="36" y="21.5" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.6">OPEN TO SOFTWARE · AI/ML · APPLIED RESEARCH</text>
+  <!-- Availability Eyebrow -->
+  <g transform="translate(42, 38)">
+    <rect x="0" y="0" width="430" height="32" rx="16" fill="#0F1433" fill-opacity="0.88" stroke="#7C3AED" stroke-opacity="0.65" stroke-width="1.1"/>
+    <circle cx="18" cy="16" r="5" fill="#34D399" class="pulse"/>
+    <text x="34" y="20.5" fill="#F1F5F9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="0.7">AVAILABLE · SOFTWARE · AI/ML · APPLIED RESEARCH</text>
   </g>
 
-  <!-- Main Heading & Bio -->
-  <text x="36" y="124" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.5">SAKSHAM SAHU</text>
-  <text x="36" y="160" fill="#38BDF8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Software, AI/ML &amp; Full-Stack Developer</text>
-  <text x="36" y="194" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">B.Tech, Mathematics &amp; Computing · MITS Gwalior (2023 – Present)</text>
-  <text x="36" y="220" fill="#B8C2E0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Building Agentic AI workflows, RAG pipelines, multilingual NLP &amp; cloud systems.</text>
-  <text x="36" y="244" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">Indore, Madhya Pradesh, India · sahusaksham333@gmail.com</text>
+  <!-- Oversized Editorial Typography -->
+  <text x="42" y="134" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="-1.2">SAKSHAM SAHU</text>
+  <text x="42" y="174" fill="#38BDF8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Software, AI/ML &amp; Full-Stack Developer</text>
+  <text x="42" y="210" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">Engineering autonomous multi-agent RAG workflows, multilingual NLP,</text>
+  <text x="42" y="234" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">and cloud-deployed backend infrastructure.</text>
+  <text x="42" y="268" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">B.Tech Mathematics &amp; Computing · MITS Gwalior · Indore, India</text>
 
-  <!-- Right Orbital Core Showcase -->
-  <g>
-    <rect x="614" y="34" width="250" height="248" rx="20" fill="#131736" stroke="#7C4DFF" stroke-width="1.4"/>
-    <ellipse cx="739" cy="148" rx="88" ry="40" fill="none" stroke="#7C3AED" stroke-width="2.2" opacity="0.75" class="spin1"/>
-    <ellipse cx="739" cy="148" rx="88" ry="40" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0.75" class="spin2"/>
-    <polygon points="739,94 784,121 784,175 739,202 694,175 694,121" fill="#1B214D" stroke="url(#hAccent)" stroke-width="2.4"/>
-    <circle cx="739" cy="148" r="14" fill="url(#hAccent)" class="pulse"/>
-    <rect x="634" y="226" width="210" height="38" rx="10" fill="#0B0F29" stroke="#353D7A" stroke-width="1"/>
-    <text x="739" y="250" text-anchor="middle" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">AGENTS != CHATBOTS</text>
+  <!-- Right 3D Isometric Glass Neural Prism -->
+  <g class="float">
+    <ellipse cx="734" cy="170" rx="108" ry="44" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.65" class="orbit1"/>
+    <ellipse cx="734" cy="170" rx="108" ry="44" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.65" class="orbit2"/>
+    <!-- Isometric Cube Facets -->
+    <polygon points="734,88 802,126 734,164 666,126" fill="url(#prismTop)" stroke="#F5F3FF" stroke-opacity="0.6" stroke-width="1.2"/>
+    <polygon points="666,126 734,164 734,244 666,206" fill="url(#prismFaceA)" stroke="#C4B5FD" stroke-opacity="0.45" stroke-width="1.2"/>
+    <polygon points="802,126 734,164 734,244 802,206" fill="url(#prismFaceB)" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.2"/>
+    <!-- Inner Glowing Core -->
+    <polygon points="734,132 764,149 734,166 704,149" fill="#FFFFFF" fill-opacity="0.75"/>
+    <circle cx="734" cy="166" r="11" fill="#38BDF8" class="pulse"/>
+    <!-- Floating Nodes -->
+    <circle cx="640" cy="116" r="4.5" fill="#C4B5FD" class="pulse"/>
+    <circle cx="826" cy="214" r="4.5" fill="#38BDF8" class="pulse"/>
+    <circle cx="816" cy="108" r="3.5" fill="#34D399"/>
   </g>
 
-  <!-- Bottom 3 High-Contrast KPI Cards -->
-  <g transform="translate(36, 306)">
-    <rect x="0" y="0" width="262" height="90" rx="14" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
-    <rect x="0" y="0" width="262" height="4" rx="2" fill="#38BDF8"/>
-    <text x="18" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">9,881+</text>
-    <text x="18" y="61" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Indexed Questions</text>
-    <text x="18" y="79" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">riseahead333.in · Neon PG</text>
+  <!-- Subtle Floating Tag under Prism -->
+  <g transform="translate(626, 266)">
+    <rect x="0" y="0" width="216" height="32" rx="16" fill="#0D1230" fill-opacity="0.9" stroke="#232B54" stroke-width="1.2"/>
+    <text x="108" y="20.5" text-anchor="middle" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">AGENTS != CHATBOTS</text>
+  </g>
 
-    <rect x="283" y="0" width="262" height="90" rx="14" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
-    <rect x="283" y="0" width="262" height="4" rx="2" fill="#D8B4FE"/>
-    <text x="301" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">4-Language</text>
-    <text x="301" y="61" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Online Compiler Engine</text>
-    <text x="301" y="79" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Python · JS · C++17 · Java</text>
+  <!-- Bottom Editorial Metric Dock (Hairline Dividers, Zero Box Fatigue) -->
+  <g transform="translate(42, 330)">
+    <rect x="0" y="0" width="816" height="92" rx="18" fill="#0B0F28" fill-opacity="0.82" stroke="url(#glassEdge)" stroke-width="1.1"/>
+    <line x1="272" y1="18" x2="272" y2="74" stroke="#232B54" stroke-width="1.2"/>
+    <line x1="544" y1="18" x2="544" y2="74" stroke="#232B54" stroke-width="1.2"/>
 
-    <rect x="566" y="0" width="262" height="90" rx="14" fill="#131736" stroke="#353D7A" stroke-width="1.3"/>
-    <rect x="566" y="0" width="262" height="4" rx="2" fill="#34D399"/>
-    <text x="584" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="800">AI Intern</text>
-    <text x="584" y="61" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Infosys Springboard</text>
-    <text x="584" y="79" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">SupportPilot · Multi-Agent RAG</text>
+    <text x="26" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800">9,881+</text>
+    <text x="26" y="60" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Indexed Questions</text>
+    <text x="26" y="78" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">riseahead333.in · Neon PG</text>
+
+    <text x="298" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800">4-Lang</text>
+    <text x="298" y="60" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Online Compiler Engine</text>
+    <text x="298" y="78" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Python 3 · JS · C++17 · Java</text>
+
+    <text x="570" y="38" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">AI Intern</text>
+    <text x="570" y="60" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Infosys Springboard</text>
+    <text x="570" y="78" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">SupportPilot · Multi-Agent RAG</text>
   </g>
 </svg>

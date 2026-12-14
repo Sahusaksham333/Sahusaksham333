@@ -1,93 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" role="img" aria-labelledby="p-title p-desc">
-  <title id="p-title">Selected Engineering &amp; AI Projects</title>
-  <desc id="p-desc">High-contrast Cyfonii Bento grid of RiseAhead, SupportPilot, Multilingual Disease Prediction, AI Chatbot, and Solar Analytics.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" width="900" height="668" role="img" aria-labelledby="v3-proj-t v3-proj-d">
+  <title id="v3-proj-t">Featured Engineering Projects — Asymmetric Bento Showcase</title>
+  <desc id="v3-proj-d">Editorial Bento grid featuring RiseAhead Platform spotlight, SupportPilot, Multilingual Disease Prediction, AI Chatbot, and Solar Analytics.</desc>
+  <defs>
+    <linearGradient id="pEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="spotBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141A42"/>
+      <stop offset="100%" stop-color="#0B112B"/>
+    </linearGradient>
+  </defs>
 
-  <rect x="1" y="1" width="898" height="570" rx="22" fill="#090B1A" stroke="#353D7A" stroke-width="1.6"/>
-  <text x="32" y="38" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">SHIPPED PLATFORMS &amp; RESEARCH PROTOTYPES</text>
-  <text x="32" y="68" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800">Selected Engineering Work</text>
+  <rect x="1" y="1" width="898" height="666" rx="26" fill="#050714" stroke="url(#pEdge)" stroke-width="1.4"/>
+  <text x="39" y="42" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">FEATURED WORK · PRODUCTION &amp; APPLIED AI</text>
+  <text x="39" y="74" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">Selected Engineering Projects</text>
 
-  <g transform="translate(32, 92)">
-    <rect x="0" y="0" width="408" height="218" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="408" height="4" rx="2" fill="#38BDF8"/>
-    <text x="18" y="28" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">PRODUCTION · OPEN SOURCE</text>
-    <text x="390" y="28" text-anchor="end" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">riseahead333.in</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="800">RiseAhead Platform</text>
-    <circle cx="22" cy="84" r="3" fill="#38BDF8"/>
-    <text x="34" y="88" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">4-language online compiler (Python 3, JS, C++17, Java)</text>
-    <circle cx="22" cy="106" r="3" fill="#38BDF8"/>
-    <text x="34" y="110" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">9,881+ chapter-indexed questions on Neon PostgreSQL</text>
-    <circle cx="22" cy="128" r="3" fill="#38BDF8"/>
-    <text x="34" y="132" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">FastAPI, Docker, Render, HTTPS/TLS &amp; GitHub Actions CI</text>
-    <circle cx="22" cy="150" r="3" fill="#38BDF8"/>
-    <text x="34" y="154" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Leaderboard scoring &amp; Brevo email OTP verification</text>
-    <rect x="18" y="178" width="77" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="56.7" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">FastAPI</text>
-    <rect x="103" y="178" width="69" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="137.6" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Docker</text>
-    <rect x="180" y="178" width="102" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="231.0" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">PostgreSQL</text>
-    <rect x="290" y="178" width="68" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="324.0" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">CI/CD</text>
+  <!-- ROW 1: FULL-WIDTH HERO SPOTLIGHT — RISEAHEAD -->
+  <g transform="translate(39, 98)">
+    <rect x="0" y="0" width="822" height="184" rx="20" fill="url(#spotBg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="24" y="0" width="140" height="3.5" rx="1.75" fill="#38BDF8"/>
+
+    <text x="24" y="30" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.9">FLAGSHIP PLATFORM · OPEN SOURCE · LIVE</text>
+    <text x="24" y="62" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">RiseAhead Platform</text>
+    <text x="24" y="88" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Deployed on a custom .IN domain (riseahead333.in) with FastAPI, Docker,</text>
+    <text x="24" y="109" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Render, DNS records, HTTPS/TLS, and automated GitHub Actions CI.</text>
+
+    <!-- Tags -->
+    <rect x="24" y="136" width="84" height="28" rx="8" fill="#0B1029" stroke="#232B54" stroke-width="1"/>
+    <text x="66" y="154.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">FastAPI</text>
+    <rect x="116" y="136" width="76" height="28" rx="8" fill="#0B1029" stroke="#232B54" stroke-width="1"/>
+    <text x="154" y="154.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Docker</text>
+    <rect x="200" y="136" width="136" height="28" rx="8" fill="#0B1029" stroke="#232B54" stroke-width="1"/>
+    <text x="268" y="154.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Neon PostgreSQL</text>
+    <rect x="344" y="136" width="96" height="28" rx="8" fill="#0B1029" stroke="#232B54" stroke-width="1"/>
+    <text x="392" y="154.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Brevo OTP</text>
+
+    <!-- Right Mini-Terminal Spec Panel -->
+    <g transform="translate(526, 22)">
+      <rect x="0" y="0" width="274" height="140" rx="14" fill="#06091B" stroke="#232B54" stroke-width="1.2"/>
+      <circle cx="18" cy="18" r="4" fill="#EF4444"/>
+      <circle cx="31" cy="18" r="4" fill="#F59E0B"/>
+      <circle cx="44" cy="18" r="4" fill="#10B981"/>
+      <text x="62" y="22" fill="#A5B4D4" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">riseahead333.in</text>
+      <text x="16" y="52" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">▸ 4-Language Compiler</text>
+      <text x="26" y="72" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Python 3 · JS · C++17 · Java</text>
+      <text x="16" y="100" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">▸ 9,881+ Chapter Questions</text>
+      <text x="26" y="120" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Leaderboard + OTP Auth</text>
+    </g>
   </g>
-  <g transform="translate(460, 92)">
-    <rect x="0" y="0" width="408" height="218" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="408" height="4" rx="2" fill="#D8B4FE"/>
-    <text x="18" y="28" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">INFOSYS SPRINGBOARD · ONGOING</text>
-    <text x="390" y="28" text-anchor="end" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Multi-Agent RAG</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="800">SupportPilot Agent</text>
-    <circle cx="22" cy="84" r="3" fill="#D8B4FE"/>
-    <text x="34" y="88" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Ticket classification &amp; priority triage engine</text>
-    <circle cx="22" cy="106" r="3" fill="#D8B4FE"/>
-    <text x="34" y="110" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">ChromaDB + Ollama RAG knowledge troubleshooting</text>
-    <circle cx="22" cy="128" r="3" fill="#D8B4FE"/>
-    <text x="34" y="132" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Multi-agent diagnosis, validation &amp; escalation flows</text>
-    <circle cx="22" cy="150" r="3" fill="#D8B4FE"/>
-    <text x="34" y="154" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Automated Jira sync &amp; customer email workflows</text>
-    <rect x="18" y="178" width="69" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="52.6" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Python</text>
-    <rect x="95" y="178" width="77" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="133.7" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">FastAPI</text>
-    <rect x="180" y="178" width="86" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="222.8" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">ChromaDB</text>
-    <rect x="273" y="178" width="69" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="307.6" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Ollama</text>
+
+  <!-- ROW 2: ASYMMETRIC SPLIT (58% SupportPilot / 42% Multilingual Disease Prediction) -->
+  <g transform="translate(39, 300)">
+    <rect x="0" y="0" width="474" height="176" rx="20" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="22" y="0" width="110" height="3.5" rx="1.75" fill="#C4B5FD"/>
+    <text x="22" y="30" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">INFOSYS SPRINGBOARD · ONGOING</text>
+    <text x="22" y="60" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="800">SupportPilot Agent</text>
+    <text x="22" y="86" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">AI customer support &amp; ticket resolution platform using</text>
+    <text x="22" y="106" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">FastAPI, ML classification, ChromaDB + Ollama RAG,</text>
+    <text x="22" y="126" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Jira integration, and automated email communication.</text>
+    <text x="22" y="156" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Python · FastAPI · ChromaDB · Ollama · Jira</text>
   </g>
-  <g transform="translate(32, 330)">
-    <rect x="0" y="0" width="408" height="218" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="408" height="4" rx="2" fill="#34D399"/>
-    <text x="18" y="28" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">NLP PROTOTYPE</text>
-    <text x="390" y="28" text-anchor="end" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Localized AI</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="800">Multilingual Disease Prediction</text>
-    <circle cx="22" cy="84" r="3" fill="#34D399"/>
-    <text x="34" y="88" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Multilingual NLP diagnostic prototype in Python</text>
-    <circle cx="22" cy="106" r="3" fill="#34D399"/>
-    <text x="34" y="110" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Processes diverse regional &amp; linguistic symptom inputs</text>
-    <circle cx="22" cy="128" r="3" fill="#34D399"/>
-    <text x="34" y="132" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Designed for accessible early-stage triage guidance</text>
-    <rect x="18" y="178" width="69" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="52.6" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Python</text>
-    <rect x="95" y="178" width="68" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="129.0" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">NLP</text>
-    <rect x="171" y="178" width="118" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="230.2" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Multilingual</text>
+
+  <g transform="translate(531, 300)">
+    <rect x="0" y="0" width="330" height="176" rx="20" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="22" y="0" width="90" height="3.5" rx="1.75" fill="#34D399"/>
+    <text x="22" y="30" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">NLP PROTOTYPE</text>
+    <text x="22" y="60" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Multilingual Disease</text>
+    <text x="22" y="84" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Prediction System</text>
+    <text x="22" y="112" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Multilingual NLP diagnostic prototype</text>
+    <text x="22" y="131" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">improving localized accessibility.</text>
+    <text x="22" y="158" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Python · NLP · Multilingual</text>
   </g>
-  <g transform="translate(460, 330)">
-    <rect x="0" y="0" width="408" height="218" rx="16" fill="#131736" stroke="#353D7A" stroke-width="1.4"/>
-    <rect x="0" y="0" width="408" height="4" rx="2" fill="#FB923C"/>
-    <text x="18" y="28" fill="#FB923C" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">LLMS &amp; DATA ANALYTICS</text>
-    <text x="390" y="28" text-anchor="end" fill="#B8C2E0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Hugging Face · Pandas</text>
-    <text x="18" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="800">AI Chatbot &amp; Solar Analytics</text>
-    <circle cx="22" cy="84" r="3" fill="#FB923C"/>
-    <text x="34" y="88" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Real-time Hugging Face LLM interactive chatbot</text>
-    <circle cx="22" cy="106" r="3" fill="#FB923C"/>
-    <text x="34" y="110" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Evaluated prompt consistency across varied inputs</text>
-    <circle cx="22" cy="128" r="3" fill="#FB923C"/>
-    <text x="34" y="132" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Solar plant &amp; weather pipeline for efficiency trends</text>
-    <rect x="18" y="178" width="118" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="77.2" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Hugging Face</text>
-    <rect x="144" y="178" width="68" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="178.0" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">LLMs</text>
-    <rect x="220" y="178" width="69" height="26" rx="7" fill="#1B214D" stroke="#353D7A" stroke-width="1"/>
-    <text x="254.6" y="195.5" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Pandas</text>
+
+  <!-- ROW 3: 50/50 SPLIT (AI-Powered Chatbot / Solar Power Plant Data Analysis) -->
+  <g transform="translate(39, 494)">
+    <rect x="0" y="0" width="402" height="142" rx="20" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="22" y="0" width="90" height="3.5" rx="1.75" fill="#E879F9"/>
+    <text x="22" y="28" fill="#E879F9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LLMS · INFERENCE EVALUATION</text>
+    <text x="22" y="56" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">AI-Powered Chatbot</text>
+    <text x="22" y="82" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Interactive real-time chatbot on Hugging Face APIs</text>
+    <text x="22" y="102" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">with output consistency eval across varied prompts.</text>
+    <text x="22" y="126" fill="#C4B5FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Hugging Face APIs · LLMs · Python</text>
+  </g>
+
+  <g transform="translate(459, 494)">
+    <rect x="0" y="0" width="402" height="142" rx="20" fill="#0C1026" stroke="#232B54" stroke-width="1.2"/>
+    <rect x="22" y="0" width="90" height="3.5" rx="1.75" fill="#FBBF24"/>
+    <text x="22" y="28" fill="#FBBF24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">DATA PIPELINE · ANALYTICS</text>
+    <text x="22" y="56" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Solar Power Plant Analysis</text>
+    <text x="22" y="82" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Python data pipeline analyzing solar generation</text>
+    <text x="22" y="102" fill="#E2E8F0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">and weather datasets for efficiency &amp; trends.</text>
+    <text x="22" y="126" fill="#FBBF24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Python · Pandas · Data Visualization</text>
   </g>
 </svg>
