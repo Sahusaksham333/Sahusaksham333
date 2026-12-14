@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-labelledby="c-foot-title c-foot-desc">
+  <title id="c-foot-title">Build, Experiment, Evaluate, Contribute, Repeat</title>
+  <desc id="c-foot-desc">Cyfonii animated cosmic wave footer.</desc>
+  <defs>
+    <linearGradient id="cyfWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5C27FE" stop-opacity="0.3"/>
+      <stop offset="35%" stop-color="#DEC7FF" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#58A6FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#5C27FE" stop-opacity="0.3"/>
+    </linearGradient>
+    <style>
+      .wave { stroke-dasharray: 14 8; animation: waveSlide 10s linear infinite; }
+      @keyframes waveSlide { from { stroke-dashoffset: 220; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="114" rx="16" fill="#070A29" stroke="#2B3068" stroke-width="1.5"/>
+  <text x="600" y="36" text-anchor="middle" fill="#FFFFFF" font-family="'Orbitron', 'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2">BUILD  →  EXPERIMENT  →  EVALUATE  →  CONTRIBUTE  →  REPEAT</text>
+  <text x="600" y="58" text-anchor="middle" fill="#8890B5" font-family="'Readex Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Indore, Madhya Pradesh, India · sahusaksham333@gmail.com · riseahead333.in</text>
+  <path d="M 36 88 Q 186 72 336 88 T 636 88 T 936 88 T 1164 88" fill="none" stroke="url(#cyfWave)" stroke-width="2.5" class="wave"/>
+  <path d="M 36 96 Q 186 80 336 96 T 636 96 T 936 96 T 1164 96" fill="none" stroke="#2B3068" stroke-width="1" opacity="0.65"/>
+</svg>
